@@ -53,7 +53,7 @@ Medicare tiene distintas "partes". No tienes que tomarlas todas, pero entender q
 
 **Costo**:
 - Sin prima mensual (la mayoría de las personas)
-- Deducible: $1,736 por período de prestaciones (2026)
+- Deducible: $1,776 por período de prestaciones (2027)
 - Copagos/coseguro para estadías más largas
 
 **Cuándo la necesitas**: Si te hospitalizan, te admiten en un hogar de ancianos o necesitas cuidados paliativos
@@ -71,8 +71,8 @@ Medicare tiene distintas "partes". No tienes que tomarlas todas, pero entender q
 - Muchos servicios preventivos
 
 **Costo**:
-- Prima mensual: $202.90 estándar; más alta para ingresos más altos a través de IRMAA (2026)
-- Deducible anual: $283 (2026)
+- Prima mensual: $209.40 estándar; más alta para ingresos más altos a través de IRMAA (2027)
+- Deducible anual: $292 (2027)
 - Copago o coseguro (20 % del monto aprobado después del deducible)
 
 **Cuándo la necesitas**: Citas médicas regulares, atención preventiva, pruebas
@@ -86,9 +86,9 @@ Medicare tiene distintas "partes". No tienes que tomarlas todas, pero entender q
 
 **Costo**:
 - Prima mensual: varía según el plan y la región
-- Deducible anual: Hasta $615 (2026)
+- Deducible anual: Hasta $700 (2027)
 - Copago por cada receta: varía según el plan y el nivel del medicamento
-- Tope de gastos de bolsillo: Desde 2025 ya no existe el "agujero de dona" (donut hole); una vez que tus gastos de bolsillo en medicamentos alcanzan los $2,100 (2026), pagas $0 por los medicamentos cubiertos durante el resto del año
+- Tope de gastos de bolsillo: Desde 2025 ya no existe el "agujero de dona" (donut hole); una vez que tus gastos de bolsillo en medicamentos alcanzan los $2,400 (2027), pagas $0 por los medicamentos cubiertos durante el resto del año
 
 **Cuándo la necesitas**: Si tomas medicamentos recetados
 
@@ -272,7 +272,7 @@ Si Medicare niega un servicio o medicamento:
 
 **Máximo de gastos de bolsillo** (reemplazó al antiguo "agujero de dona"):
 - Desde 2025, la Parte D tiene un tope anual firme para los gastos de bolsillo en medicamentos
-- En 2026, una vez que has pagado $2,100 de tu bolsillo, pagas $0 por los medicamentos cubiertos durante el resto del año
+- En 2027, una vez que has pagado $2,400 de tu bolsillo, pagas $0 por los medicamentos cubiertos durante el resto del año
 - La antigua fase de vacío de cobertura ("agujero de dona") ya no existe
 - Un Plan de Pago de Medicamentos Recetados de Medicare opcional te permite distribuir los costos a lo largo del año
 

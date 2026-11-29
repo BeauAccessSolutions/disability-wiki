@@ -33,7 +33,7 @@ Puedes recibir el SSI si cumples con TODOS estos requisitos:
 - Tienes 65 años o más
 
 **Límite de ingresos**:
-- Tus ingresos mensuales están por debajo del límite federal ($994/mes en 2026, pero varía según el estado)
+- Tus ingresos mensuales están por debajo del límite federal ($1,029/mes en 2027, pero varía según el estado)
 - Algunos ingresos no cuentan para este límite
 
 **Límite de recursos**:
@@ -45,12 +45,12 @@ Puedes recibir el SSI si cumples con TODOS estos requisitos:
 - Vivir en EE. UU. (no estar fuera del país más de 30 días consecutivos)
 
 **Trabajo** (principalmente al momento de solicitar, en reclamos por discapacidad):
-- Cuando solicitas por primera vez por motivo de discapacidad, la SSA verifica si estás trabajando por encima del nivel de "actividad lucrativa sustancial" (substantial gainful activity, SGA) ($1,690/mes en 2026, para personas no ciegas)
+- Cuando solicitas por primera vez por motivo de discapacidad, la SSA verifica si estás trabajando por encima del nivel de "actividad lucrativa sustancial" (substantial gainful activity, SGA) ($1,770/mes en 2027, para personas no ciegas)
 - *Una vez que recibes el SSI, la SGA ya no es el criterio; en cambio, la SSA cuenta tus ingresos frente al límite de ingresos, y los incentivos al trabajo te permiten conservar parte del SSI mientras trabajas*
 
 ## Qué paga el SSI
 
-**Monto mensual de la prestación**: La tasa base federal es de $994/mes (2026), pero varía según el estado. Algunos estados pagan más.
+**Monto mensual de la prestación**: La tasa base federal es de $1,029/mes (2027), pero varía según el estado. Algunos estados pagan más.
 
 **Tu pago real** depende de:
 - Cuántos otros ingresos tienes (el SSI cuenta algunos ingresos)
@@ -83,7 +83,7 @@ Puedes recibir el SSI si cumples con TODOS estos requisitos:
 **Ingresos del trabajo** (provenientes de un empleo):
 - Los primeros $65/mes no cuentan
 - El 50 % de las ganancias restantes no cuenta
-- Así, puedes ganar alrededor de $2,073 y aun así recibir algo de SSI
+- Así, puedes ganar alrededor de $2,143 al mes (2027, con la tasa federal y sin otros ingresos) y aun así recibir algo de SSI
 
 **Ingresos no provenientes del trabajo**:
 - Prestaciones del Seguro Social
@@ -117,7 +117,7 @@ Puedes recibir el SSI si cumples con TODOS estos requisitos:
 
 **Exclusión de ingresos por trabajo de estudiantes**:
 - Si tienes menos de 22 años y eres estudiante, algunas ganancias no cuentan
-- Hasta $2,410/mes (2026) o $9,730/año durante el año escolar
+- Hasta $2,500/mes (2027) o $10,080/año durante el año escolar
 
 **Asistencia para la Planificación de Incentivos al Trabajo (WIPA)**:
 - Asesoramiento gratuito sobre cómo el trabajo afecta las prestaciones

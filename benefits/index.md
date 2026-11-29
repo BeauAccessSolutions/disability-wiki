@@ -134,7 +134,7 @@ Who qualifies:
 
 Important to know:
 - After 9 months of benefits, you get Medicare (medical insurance)
-- You can work and earn some money (Substantial Gainful Activity limit changes yearly; $1,690/month in 2026 for non-blind beneficiaries)
+- You can work and earn some money (Substantial Gainful Activity limit changes yearly; $1,770/month in 2027 for non-blind beneficiaries)
 - Spouse and children can receive family benefits
 - Continuing Disability Review means they check if your disability still qualifies you
 - You can appeal denials multiple times
@@ -145,7 +145,7 @@ Important to know:
 
 Who qualifies:
 - You have a disability
-- Your income is low (the 2026 federal SSI base is $994/month for an individual; countable-income rules determine the actual cutoff)
+- Your income is low (the 2027 federal SSI base is $1,029/month for an individual; countable-income rules determine the actual cutoff)
 - Your resources are under $2,000 ($3,000 for a couple)
 - You're a U.S. citizen or permanent resident
 

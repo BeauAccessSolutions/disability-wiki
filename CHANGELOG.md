@@ -6,6 +6,17 @@ All notable changes to the Disability Wiki project are documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- **SSA and Medicare figures updated to 2027** (2026-11-29; `benefits/us/ssi`,
+  `benefits/us/working-while-on-disability`, `benefits/us/medicare`, `benefits/index`,
+  `benefits/poverty-and-benefits-trap` + `es/`): SSI federal rate $994 → **$1,029**;
+  SGA $1,690/$2,830 → **$1,770/$2,950**; trial work month $1,210 → **$1,270**; SSI student
+  exclusion → **$2,500/mo, $10,080/yr**; SSI break-even ~$2,073 → **~$2,143**; Medicare
+  Part A deductible **$1,776**, Part B premium **$209.40** and deductible **$292**, Part D
+  deductible **$700** and out-of-pocket cap **$2,400**. Sources: the SSA 2027 COLA fact
+  sheet and OACT pages, the CMS 2027 Parts A & B fact sheet, and the CY2027 Part D
+  announcement. All take effect January 2027.
+
 ### Fixed
 - **US crisis line now uses its current name** (2026-09-29,
   [`crisis/index.md`](crisis/index.md) + `es/`, [`docs/CLAIMS.md`](docs/CLAIMS.md)): the

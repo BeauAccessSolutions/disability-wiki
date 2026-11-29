@@ -75,6 +75,13 @@ Numbers below were corrected in the 2026-06 crisis audits (commits `78b2ed3`,
 | benefits/us/ssi | In-kind **food** no longer counts as ISM | effective **2024-09-30** | SSA final rule | 2026-06 | ✅ (page had been outdated) |
 | benefits/us/ssi | General income exclusion | first **$20/month** of most income | SSA | 2026-06 | ✅ (corrected the "gifts" myth) |
 | benefits/us/ssi | Vehicle exclusion | one vehicle excluded regardless of value | SSA | 2026-06 | ✅ (corrected "car up to a certain value"; had propagated to benefits/index) |
+| benefits/us/ssi, benefits/index, poverty-and-benefits-trap (+ es/) | SSI federal payment standard | **$1,029** individual / **$1,544** couple (2027; 3.6% COLA) | SSA 2027 COLA fact sheet (ssa.gov/news/en/cola/factsheets/2027.html) + ssa.gov/oact/cola/SSI.html | 2026-11 | ✅ adjusts every Jan |
+| benefits/us/ssi (+ es/) | SSI earned-income break-even | **~$2,143/mo** (2 × $1,029 + $85; federal rate, no other income) | derived from the row above | 2026-11 | ✅ recompute when the federal rate changes |
+| benefits/us/ssi, working-while-on-disability, benefits/index (+ es/) | SGA | **$1,770** non-blind / **$2,950** blind (2027) | SSA 2027 COLA fact sheet (ssa.gov/news/en/cola/factsheets/2027.html) + ssa.gov/oact/cola/sga.html | 2026-11 | ✅ adjusts every Jan |
+| benefits/us/working-while-on-disability (+ es/) | Trial work month trigger | **$1,270/mo** (2027) | SSA 2027 COLA fact sheet (ssa.gov/news/en/cola/factsheets/2027.html) + ssa.gov/oact/cola/twp.html | 2026-11 | ✅ adjusts every Jan |
+| benefits/us/ssi (+ es/) | SSI student earned-income exclusion | **$2,500/mo, $10,080/yr** (2027) | SSA 2027 COLA fact sheet (ssa.gov/news/en/cola/factsheets/2027.html) (single SSA source) | 2026-11 | ✅ adjusts every Jan |
+| benefits/us/medicare (+ es/) | Part A deductible / Part B premium / Part B deductible | **$1,776** / **$209.40** / **$292** (2027) | CMS fact sheet "2027 Medicare Parts A & B Premiums and Deductibles" | 2026-11 | ✅ adjusts every Jan |
+| benefits/us/medicare (+ es/) | Part D max deductible / out-of-pocket threshold | **$700** / **$2,400** (2027) | CMS CY2027 Rate Announcement (2026-04-06), Table V-2 | 2026-11 | ✅ adjusts every Jan |
 
 ## Legal rules & deadlines (cross-jurisdiction — heatmap hot zone)
 

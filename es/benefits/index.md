@@ -134,7 +134,7 @@ Quién reúne los requisitos:
 
 Importante saber:
 - Después de 9 meses de prestaciones, obtienes Medicare (seguro médico)
-- Puedes trabajar y ganar algo de dinero (el límite de Actividad Lucrativa Sustancial cambia cada año; $1,690/mes en 2026 para beneficiarios no ciegos)
+- Puedes trabajar y ganar algo de dinero (el límite de Actividad Lucrativa Sustancial cambia cada año; $1,770/mes en 2027 para beneficiarios no ciegos)
 - El cónyuge y los hijos pueden recibir prestaciones familiares
 - La Revisión Continua de Discapacidad (Continuing Disability Review) significa que verifican si tu discapacidad aún te da derecho a las prestaciones
 - Puedes apelar las denegaciones varias veces
@@ -145,7 +145,7 @@ Importante saber:
 
 Quién reúne los requisitos:
 - Tienes una discapacidad
-- Tus ingresos son bajos (la base federal de SSI en 2026 es de $994/mes para una persona; las reglas de ingreso contable determinan el límite real)
+- Tus ingresos son bajos (la base federal de SSI en 2027 es de $1,029/mes para una persona; las reglas de ingreso contable determinan el límite real)
 - Tus recursos son menores de $2,000 ($3,000 para una pareja)
 - Eres ciudadano de EE. UU. o residente permanente
 

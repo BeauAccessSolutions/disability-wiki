@@ -52,7 +52,7 @@ Esto significa que:
 
 **Estados Unidos (SSI)**:
 
-- Prestación base: aproximadamente $994/mes para una persona (tarifa federal de 2026)
+- Prestación base: aproximadamente $1,029/mes para una persona (tarifa federal de 2027)
 - Por cada $2 que ganas, el SSI se reduce en $1
 - En cierto punto, las prestaciones terminan por completo
 - Cuando las prestaciones terminan, también termina Medicaid en muchos estados

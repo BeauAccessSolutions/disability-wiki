@@ -52,7 +52,7 @@ This means:
 
 **United States (SSI)**:
 
-- Base benefit: approximately $994/month for an individual (2026 federal rate)
+- Base benefit: approximately $1,029/month for an individual (2027 federal rate)
 - For every $2 you earn, SSI is reduced by $1
 - At a certain point, benefits end entirely
 - When benefits end, so does Medicaid in many states

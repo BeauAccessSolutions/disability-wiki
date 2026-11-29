@@ -33,7 +33,7 @@ You can get SSI if you meet ALL of these requirements:
 - You're age 65 or older
 
 **Income limit**:
-- Your monthly income is below the federal limit ($994/month in 2026, but varies by state)
+- Your monthly income is below the federal limit ($1,029/month in 2027, but varies by state)
 - Some income doesn't count toward this limit
 
 **Resource limit**:
@@ -45,12 +45,12 @@ You can get SSI if you meet ALL of these requirements:
 - Live in the U.S. (not outside the country more than 30 consecutive days)
 
 **Work** (mainly at application, for disability claims):
-- When you first apply based on disability, SSA checks whether you're working above the "substantial gainful activity" (SGA) level ($1,690/month in 2026, non-blind)
+- When you first apply based on disability, SSA checks whether you're working above the "substantial gainful activity" (SGA) level ($1,770/month in 2027, non-blind)
 - *Once you're receiving SSI, SGA is no longer the test — SSA instead counts your income against the income limit, and work incentives let you keep some SSI while working*
 
 ## What SSI Pays
 
-**Monthly benefit amount**: Federal base rate is $994/month (2026), but varies by state. Some states pay more.
+**Monthly benefit amount**: Federal base rate is $1,029/month (2027), but varies by state. Some states pay more.
 
 **Your actual payment** depends on:
 - How much other income you have (SSI counts some income)
@@ -83,7 +83,7 @@ You can get SSI if you meet ALL of these requirements:
 **Earned income** (from work):
 - First $65/month doesn't count
 - 50% of remaining earnings don't count
-- So you can earn ~$2,073 and still get some SSI
+- So you can earn ~$2,143 a month (2027, at the federal rate with no other income) and still get some SSI
 
 **Unearned income** (not from work):
 - Social Security benefits
@@ -117,7 +117,7 @@ You can get SSI if you meet ALL of these requirements:
 
 **Student Earned Income Exclusion**:
 - If you're under 22 and a student, some earnings don't count
-- Up to $2,410/month (2026) or $9,730/year for school year
+- Up to $2,500/month (2027) or $10,080/year for school year
 
 **Work Incentives Planning Assistance (WIPA)**:
 - Free counseling on how work affects benefits
