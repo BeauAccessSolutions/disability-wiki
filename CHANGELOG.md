@@ -6,6 +6,20 @@ All notable changes to the Disability Wiki project are documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- **Site survey: one more question and two honesty lines** (2026-11-29, `site/src/lib/survey.ts`,
+  `site/src/components/SurveyForm.astro`, `privacy.md`): adds "who should a research
+  section be written for first?" (now 8 questions). The form and the privacy policy now
+  say that answers can't be found or deleted once sent, and the form promises to post
+  what we learn. Survey round bumped to `2026-12b` so counts from the 7-question version
+  stay separate.
+
+### Added
+- **Research-section design document** (2026-11-29,
+  [`docs/research-section-design.md`](docs/research-section-design.md)): the agreed plan
+  for restructuring `research/`. Internal planning doc; nothing in it is built, and every
+  source it names is unverified.
+
 ### Added
 - **Anonymous site survey** (2026-11-29, `/survey/` + `/es/survey/`,
   `site/functions/api/survey.ts`, `site/src/lib/survey.ts`, `site/schema/survey_tally.sql`):
