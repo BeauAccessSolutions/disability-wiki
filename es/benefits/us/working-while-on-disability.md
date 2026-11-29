@@ -1,6 +1,6 @@
 ---
 title: Trabajar mientras recibes prestaciones por discapacidad (EE. UU.)
-description: Cómo funcionan realmente el Trial Work Period, el SGA y las reglas de ingresos del SSI, cuáles son las cifras de 2026 y cómo probar el trabajo sin perderlo todo.
+description: Cómo funcionan realmente el Trial Work Period, el SGA y las reglas de ingresos del SSI, cuáles son las cifras de 2027 y cómo probar el trabajo sin perderlo todo.
 published: true
 date: 2026-08-18T00:00:00.000Z
 tags: 
@@ -49,7 +49,7 @@ Algunas personas reciben ambos. Si es tu caso, ambos conjuntos de reglas aplican
 
 Tienes **nueve meses de prueba** en los que puedes ganar cualquier cantidad y seguir recibiendo tu prestación completa. No tienen que ser consecutivos. Se cuentan dentro de una ventana móvil de sesenta meses.
 
-Un mes cuenta como mes de prueba solo si tus ingresos superan cierta cantidad, **$1,210 al mes en 2026**. Si ganas menos, el mes no cuenta contra tus nueve.
+Un mes cuenta como mes de prueba solo si tus ingresos superan cierta cantidad, **$1,270 al mes en 2027**. Si ganas menos, el mes no cuenta contra tus nueve.
 
 El período de prueba de trabajo no aplica al SSI.
 
@@ -57,7 +57,7 @@ El período de prueba de trabajo no aplica al SSI.
 
 Después de los nueve meses de prueba comienza un período extendido de elegibilidad de **treinta y seis meses**. Durante ese tiempo recibes tu prestación en los meses en que tus ingresos no superen el nivel de SGA, y no la recibes en los meses en que sí lo superes. Las prestaciones se apagan y se encienden con tus ingresos en vez de terminarse.
 
-Para 2026, la actividad sustancial y lucrativa es de **$1,690 al mes** para personas no ciegas y de **$2,830 al mes** para personas legalmente ciegas. Los gastos de trabajo relacionados con la discapacidad pueden descontarse antes de la comparación, lo que a veces deja los ingresos computables por debajo del umbral.
+Para 2027, la actividad sustancial y lucrativa es de **$1,770 al mes** para personas no ciegas y de **$2,950 al mes** para personas legalmente ciegas. Los gastos de trabajo relacionados con la discapacidad pueden descontarse antes de la comparación, lo que a veces deja los ingresos computables por debajo del umbral.
 
 ### Después de eso
 
@@ -107,15 +107,15 @@ Si recibes un aviso de sobrepago, puede apelarse, y puede pedirse una exención 
 
 ---
 
-## Cifras de 2026
+## Cifras de 2027
 
-Verificadas contra los montos publicados por la SSA en agosto de 2026. **Estas cifras cambian cada año**, así que confirma los valores vigentes antes de basarte en ellas.
+Verificadas contra los montos de 2027 publicados por la SSA en noviembre de 2026. **Estas cifras cambian cada año**, así que confirma los valores vigentes antes de basarte en ellas.
 
-| Concepto | Monto 2026 | Aplica a |
+| Concepto | Monto 2027 | Aplica a |
 |---|---|---|
-| Umbral del mes de prueba de trabajo | $1,210 al mes | Solo SSDI |
-| SGA, personas no ciegas | $1,690 al mes | SSDI y SSI |
-| SGA, personas ciegas | $2,830 al mes | Solo SSDI, no SSI |
+| Umbral del mes de prueba de trabajo | $1,270 al mes | Solo SSDI |
+| SGA, personas no ciegas | $1,770 al mes | SSDI y SSI |
+| SGA, personas ciegas | $2,950 al mes | Solo SSDI, no SSI |
 | Exclusión general de ingresos del SSI | $20 al mes | SSI |
 | Exclusión de ingresos del trabajo del SSI | $65 más la mitad del resto | SSI |
 

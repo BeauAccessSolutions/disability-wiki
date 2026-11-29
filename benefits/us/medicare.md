@@ -53,7 +53,7 @@ Medicare has different "parts." You don't have to take all of them, but understa
 
 **Cost**:
 - No monthly premium (most people)
-- Deductible: $1,736 per benefit period (2026)
+- Deductible: $1,776 per benefit period (2027)
 - Copayments/coinsurance for longer stays
 
 **When you need it**: If you're hospitalized, admitted to nursing home, or need hospice
@@ -71,8 +71,8 @@ Medicare has different "parts." You don't have to take all of them, but understa
 - Many preventive services
 
 **Cost**:
-- Monthly premium: $202.90 standard; higher for higher incomes via IRMAA (2026)
-- Annual deductible: $283 (2026)
+- Monthly premium: $209.40 standard; higher for higher incomes via IRMAA (2027)
+- Annual deductible: $292 (2027)
 - Copay or coinsurance (20% of approved amount after deductible)
 
 **When you need it**: Regular doctor appointments, preventive care, testing
@@ -86,9 +86,9 @@ Medicare has different "parts." You don't have to take all of them, but understa
 
 **Cost**:
 - Monthly premium: varies by plan and region
-- Annual deductible: Up to $615 (2026)
+- Annual deductible: Up to $700 (2027)
 - Copay for each prescription: varies by plan and drug tier
-- Out-of-pocket cap: As of 2025 the "donut hole" is gone — once your out-of-pocket drug costs reach $2,100 (2026), you pay $0 for covered drugs for the rest of the year
+- Out-of-pocket cap: As of 2025 the "donut hole" is gone — once your out-of-pocket drug costs reach $2,400 (2027), you pay $0 for covered drugs for the rest of the year
 
 **When you need it**: If you take prescription medications
 
@@ -272,7 +272,7 @@ If Medicare denies a service or medication:
 
 **Out-of-pocket maximum** (replaced the old "donut hole"):
 - As of 2025, Part D has a hard yearly cap on out-of-pocket drug costs
-- In 2026, once you have paid $2,100 out of pocket, you pay $0 for covered drugs for the rest of the year
+- In 2027, once you have paid $2,400 out of pocket, you pay $0 for covered drugs for the rest of the year
 - The old coverage-gap ("donut hole") phase no longer exists
 - An optional Medicare Prescription Payment Plan lets you spread costs across the year
 

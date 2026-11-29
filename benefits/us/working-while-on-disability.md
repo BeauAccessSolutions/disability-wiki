@@ -1,6 +1,6 @@
 ---
 title: Working While on Disability (US)
-description: How the Trial Work Period, SGA, and SSI earnings rules actually work, what the 2026 figures are, and how to try work without losing everything.
+description: How the Trial Work Period, SGA, and SSI earnings rules actually work, what the 2027 figures are, and how to try work without losing everything.
 published: true
 date: 2026-08-18T00:00:00.000Z
 tags: 
@@ -49,7 +49,7 @@ Some people receive both. If that is you, both sets of rules apply to their resp
 
 You get **nine trial work months** in which you can earn any amount at all and still receive your full benefit. They do not have to be consecutive. They are counted within a rolling sixty-month window.
 
-A month counts as a trial work month only if your earnings exceed a set amount, **$1,210 per month in 2026**. Earn below that and the month does not count against your nine.
+A month counts as a trial work month only if your earnings exceed a set amount, **$1,270 per month in 2027**. Earn below that and the month does not count against your nine.
 
 The trial work period does not apply to SSI.
 
@@ -57,7 +57,7 @@ The trial work period does not apply to SSI.
 
 After the nine trial months, a **thirty-six month** extended period of eligibility begins. During it, you receive your benefit for any month your earnings are not above the substantial gainful activity level, and you do not receive it for months you are above. Benefits switch off and on with your earnings rather than terminating.
 
-For 2026, substantial gainful activity is **$1,690 per month** for non-blind individuals and **$2,830 per month** for people who are statutorily blind. Impairment-related work expenses can be deducted before the comparison, which sometimes brings countable earnings below the threshold.
+For 2027, substantial gainful activity is **$1,770 per month** for non-blind individuals and **$2,950 per month** for people who are statutorily blind. Impairment-related work expenses can be deducted before the comparison, which sometimes brings countable earnings below the threshold.
 
 ### After That
 
@@ -107,15 +107,15 @@ If you receive an overpayment notice, it can be appealed, and a waiver can be re
 
 ---
 
-## 2026 Figures
+## 2027 Figures
 
-Verified against SSA's published amounts in August 2026. **These change annually**, so confirm current values before relying on them.
+Verified against SSA's published 2027 amounts in November 2026. **These change annually**, so confirm current values before relying on them.
 
-| Figure | 2026 amount | Applies to |
+| Figure | 2027 amount | Applies to |
 |---|---|---|
-| Trial work month trigger | $1,210 per month | SSDI only |
-| Substantial gainful activity, non-blind | $1,690 per month | SSDI and SSI |
-| Substantial gainful activity, blind | $2,830 per month | SSDI only, not SSI |
+| Trial work month trigger | $1,270 per month | SSDI only |
+| Substantial gainful activity, non-blind | $1,770 per month | SSDI and SSI |
+| Substantial gainful activity, blind | $2,950 per month | SSDI only, not SSI |
 | SSI general income exclusion | $20 per month | SSI |
 | SSI earned income exclusion | $65 plus half the remainder | SSI |
 
