@@ -68,7 +68,7 @@ export default defineConfig({
         {
           icon: 'github',
           label: 'GitHub',
-          href: 'https://github.com/Beaudoin0zach/disability-wiki',
+          href: 'https://github.com/BeauAccessSolutions/disability-wiki',
         },
       ],
     }),

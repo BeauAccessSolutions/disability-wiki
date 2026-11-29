@@ -74,7 +74,7 @@ Nuestras propias páginas de crisis llevan la fecha de su última revisión por 
 ## Software
 
 El código que construye este sitio y la aplicación móvil va por separado y tiene
-[licencia MIT](https://github.com/Beaudoin0zach/disability-wiki/blob/main/LICENSE), sin
+[licencia MIT](https://github.com/BeauAccessSolutions/disability-wiki/blob/main/LICENSE), sin
 condición de ShareAlike.
 
 ## Algo que esto no es
@@ -89,5 +89,5 @@ alguien.
 
 Si no sabes si algo está cubierto, o quieres hacer algo que esta página no contempla,
 pregúntanos:
-[abre un issue](https://github.com/Beaudoin0zach/disability-wiki/issues). Preferimos
+[abre un issue](https://github.com/BeauAccessSolutions/disability-wiki/issues). Preferimos
 responderte a que no lo uses.

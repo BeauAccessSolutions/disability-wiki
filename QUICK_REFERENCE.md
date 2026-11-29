@@ -244,7 +244,7 @@ git checkout -b feature-name
 |-------------|-----|
 | **Live Wiki** | http://disabilitywiki.org |
 | **Local Wiki** | http://localhost:8080 |
-| **GitHub Repo** | https://github.com/Beaudoin0zach/disability-wiki |
+| **GitHub Repo** | https://github.com/BeauAccessSolutions/disability-wiki |
 
 ---
 

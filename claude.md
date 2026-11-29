@@ -4,7 +4,7 @@ Infrastructure and content for **[disabilitywiki.org](https://disabilitywiki.org
 a knowledge base for disability rights, benefits, and support information.
 
 - **Live site**: https://disabilitywiki.org
-- **Repository**: https://github.com/Beaudoin0zach/disability-wiki
+- **Repository**: https://github.com/BeauAccessSolutions/disability-wiki
 - **Platform**: Astro Starlight static site on Cloudflare Pages
 - **BAS member** (as of 2026-07-14): a Beau Access Solutions platform app, scoped like
   Access Atlas — account-free static browsing; identity gates *contribution* only. See
@@ -137,7 +137,7 @@ check on a PR is the early warning that a merge would break the live site.
 
 - **Astro Starlight**: https://starlight.astro.build/
 - **Cloudflare Pages**: https://developers.cloudflare.com/pages/
-- **Repository / Issues**: https://github.com/Beaudoin0zach/disability-wiki
+- **Repository / Issues**: https://github.com/BeauAccessSolutions/disability-wiki
 
 **Repository Owner**: Zach Beaudoin (@Beaudoin0zach)
 
