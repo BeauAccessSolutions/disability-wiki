@@ -6,6 +6,13 @@ All notable changes to the Disability Wiki project are documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- **Claims ledger records the June crisis-number results** (2026-11-29,
+  [`docs/CLAIMS.md`](docs/CLAIMS.md)): Nigeria's She Writes Woman line (0800 800 2000)
+  was still marked as a suspected fabrication, but the 2026-06-10 audit had confirmed it.
+  The ledger now has rows for every Priority-0 result from that audit. Crisis numbers
+  are now re-verified every six months; the next pass is due 2026-12.
+
 ### Fixed
 - **US crisis line now uses its current name** (2026-09-29,
   [`crisis/index.md`](crisis/index.md) + `es/`, [`docs/CLAIMS.md`](docs/CLAIMS.md)): the
