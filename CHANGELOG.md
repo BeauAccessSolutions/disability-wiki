@@ -14,6 +14,15 @@ All notable changes to the Disability Wiki project are documented in this file.
   are now re-verified every six months; the next pass is due 2026-12.
 
 ### Fixed
+- **VA housing grants updated to FY2027** (2026-11-29,
+  [`benefits/us/veterans-benefits.md`](benefits/us/veterans-benefits.md),
+  [`housing/home-modifications.md`](housing/home-modifications.md) + `es/`): SAH max
+  $126,526 → **$133,042**; TRA $50,961 → **$53,585** (SAH-eligible) / **$9,568**
+  (SHA-eligible); added the SHA max (**$26,654**). Sources: Federal Register 2026-23354
+  and VA.gov. The TRA description was also wrong: TRA pays to adapt a family member's
+  home the veteran lives in temporarily, not "rental adjustments".
+
+### Fixed
 - **US crisis line now uses its current name** (2026-09-29,
   [`crisis/index.md`](crisis/index.md) + `es/`, [`docs/CLAIMS.md`](docs/CLAIMS.md)): the
   crisis index called it the "National Suicide Prevention Lifeline", its pre-July-2022

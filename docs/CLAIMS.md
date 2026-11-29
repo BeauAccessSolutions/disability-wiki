@@ -82,6 +82,9 @@ Numbers below were corrected in the 2026-06 crisis audits (commits `78b2ed3`,
 | benefits/us/ssi | In-kind **food** no longer counts as ISM | effective **2024-09-30** | SSA final rule | 2026-06 | ✅ (page had been outdated) |
 | benefits/us/ssi | General income exclusion | first **$20/month** of most income | SSA | 2026-06 | ✅ (corrected the "gifts" myth) |
 | benefits/us/ssi | Vehicle exclusion | one vehicle excluded regardless of value | SSA | 2026-06 | ✅ (corrected "car up to a certain value"; had propagated to benefits/index) |
+| benefits/us/veterans-benefits, housing/home-modifications (+ es/) | VA Specially Adapted Housing (SAH) max | **$133,042** FY2027 (eff. 2026-10-01; +5.15%) | Fed. Reg. 2026-23354 (2026-11-17) + va.gov/housing-assistance/disability-housing-grants | 2026-11 | ✅ adjusts every Oct |
+| benefits/us/veterans-benefits (+ es/) | VA Special Home Adaptation (SHA) max | **$26,654** FY2027 | same two sources | 2026-11 | ✅ adjusts every Oct |
+| benefits/us/veterans-benefits (+ es/) | VA Temporary Residence Adaptation (TRA) max | **$53,585** (SAH-eligible) / **$9,568** (SHA-eligible) FY2027; for adapting a *family member's* home the veteran lives in temporarily | same two sources | 2026-11 | ✅ (page had described TRA as "rental adjustments … once while seeking permanent housing", unsupported) |
 
 ## Legal rules & deadlines (cross-jurisdiction — heatmap hot zone)
 
