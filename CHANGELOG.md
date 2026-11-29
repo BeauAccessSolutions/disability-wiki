@@ -21,8 +21,6 @@ All notable changes to the Disability Wiki project are documented in this file.
   (SHA-eligible); added the SHA max (**$26,654**). Sources: Federal Register 2026-23354
   and VA.gov. The TRA description was also wrong: TRA pays to adapt a family member's
   home the veteran lives in temporarily, not "rental adjustments".
-
-### Fixed
 - **US crisis line now uses its current name** (2026-09-29,
   [`crisis/index.md`](crisis/index.md) + `es/`, [`docs/CLAIMS.md`](docs/CLAIMS.md)): the
   crisis index called it the "National Suicide Prevention Lifeline", its pre-July-2022
