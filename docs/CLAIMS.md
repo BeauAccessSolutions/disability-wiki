@@ -47,7 +47,7 @@ needs re-check · 🗄️ archived (superseded).
 Highest-stakes rows. A wrong number here is a [SEV1 incident](INCIDENT_RESPONSE.md).
 Numbers below were corrected in the 2026-06 crisis audits (commits `78b2ed3`,
 `7328e33`; tracked in `translation-source-accuracy-flags.md`) and synced to `es/`.
-**Re-verify against the operating org annually** — hotlines change numbers/hours.
+**Re-verify against the operating org every six months** — hotlines change numbers/hours.
 
 | Page(s) | Claim | Value | Primary source | Verified | Status |
 |---|---|---|---|---|---|
@@ -62,10 +62,17 @@ Numbers below were corrected in the 2026-06 crisis audits (commits `78b2ed3`,
 | crisis/.../asian-pacific | Thailand Samaritans | **02-113-6789** (12:00–22:00) | Samaritans Thailand | 2026-06 | ✅ |
 | crisis/.../india | India Tele-MANAS | **14416** | Govt of India / MoHFW | 2026-06 | ✅ |
 | crisis/.../europe | Hungary lifeline | **116-123** (LESZ, 24/7) | corrected mislabel as Kék Vonal | 2026-06 | ✅ |
-| crisis/.../africa | Nigeria "She Writes Woman" line | 0800-800-2000 | flagged in AUDIT_RESULTS_2026-06-10 P0 (only on overview, absent from country page — suspected fabrication) | — | ⚠️ |
+| crisis/.../africa, global-crisis-hotlines (+ es/) | Nigeria "She Writes Woman" women's mental-health line | **0800 800 2000** (toll-free, 24/7; operating since **2020**, not 2024) | confirmed in the AUDIT_RESULTS_2026-06-10 P0 remediation (not fabricated; the launch year was the error) | 2026-06 | ✅ |
+| crisis/.../south-america | Venezuela lead line | **FPV LAPSI (0212) 416-31-16 / (0424) 290-73-38**, Fri–Sun 8–8 | replaced untraceable "0800-PSICÓLOGO" (AUDIT_RESULTS_2026-06-10 P0) | 2026-06 | ✅ |
+| crisis/.../africa | Zimbabwe lead line | **Samaritans Bulawayo +263 9 65000** (24/7); Friendship Bench 0808 4116; Childline 116 | replaced "Lifeline Zimbabwe (04) 706-055" (obsolete area code, no trace) | 2026-06 | ✅ |
+| crisis/.../asian-pacific, .../indonesia | Indonesia lead line | **Healing119 — 119 ext 8** (Kemenkes) | replaced unverifiable LSM Jangan Bunuh Diri numbers | 2026-06 | ✅ |
+| crisis/index, .../north-america, healthcare/mental-health | Canada crisis line | **988** (9-8-8 Suicide Crisis Helpline) | replaced retired Talk Suicide 1-833-456-4566 | 2026-06 | ✅ |
+| crisis/.../asian-pacific, healthcare/mental-health, housing/homelessness-and-disability | Confirmed unchanged in the P0 pass: Pakistan Umang, Hong Kong 18111 (Dec 2023 launch correct), Fiji 1543, Brazil CVV 188, Trans Lifeline, Trevor, SAMHSA, NCHV, 211 | as listed on pages | AUDIT_RESULTS_2026-06-10 remediation log | 2026-06 | ✅ |
 
-> **Open:** complete the AUDIT_RESULTS_2026-06-10 Priority-0 crisis-number
-> re-verification for never-audited regions, then promote rows here.
+> **P0 status:** all 16 Priority-0 items in AUDIT_RESULTS_2026-06-10 were verified
+> or fixed on 2026-06-10 (see that file's remediation log); this ledger was brought
+> up to date 2026-11-29. **Next scheduled re-verification of every row in this
+> section: 2026-12** (six months after the June pass).
 
 ## Benefits figures (US)
 
