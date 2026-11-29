@@ -107,13 +107,23 @@ def normalize_wiki_path(link_url):
         path = path[:-3]
     return path  # repo-root-relative, no extension
 
+ASTRO_PAGES_DIR = BASE_DIR / "site" / "src" / "pages"
+
 def check_link_exists(path):
-    """A page link resolves if ``path.md`` or ``path/index.md`` exists."""
+    """A page link resolves if ``path.md`` or ``path/index.md`` exists, or if the
+    route is a hand-built Astro page (``site/src/pages/<path>.astro`` or
+    ``<path>/index.astro``), e.g. /survey/ and /contribute/. Those routes are real
+    and still checked; only dynamic ``[param]`` routes would be invisible here.
+    """
     if not path:
         return True  # bare "/" -> site root
     if (BASE_DIR / f"{path}.md").exists():
         return True
     if (BASE_DIR / path / "index.md").exists():
+        return True
+    if (ASTRO_PAGES_DIR / f"{path}.astro").exists():
+        return True
+    if (ASTRO_PAGES_DIR / path / "index.astro").exists():
         return True
     return False
 

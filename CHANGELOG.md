@@ -6,6 +6,17 @@ All notable changes to the Disability Wiki project are documented in this file.
 
 ## [Unreleased]
 
+### Added
+- **Anonymous site survey** (2026-11-29, `/survey/` + `/es/survey/`,
+  `site/functions/api/survey.ts`, `site/src/lib/survey.ts`, `site/schema/survey_tally.sql`):
+  seven optional multiple-choice questions, with an email line for anything else.
+  Stores only a count per answer (no row per response, no IP, cookie, ID, time or free
+  text), in the existing page-feedback D1 database. Works without JavaScript. In the iOS
+  app the page links out to the website instead. Linked from the contact pages;
+  `privacy.md` updated to describe it. **Needs one provisioning command**
+  (`docs/deploy-feedback.md`); until then submissions land on an honest
+  "didn't record" page.
+
 ### Security
 - **jose 5.10 → 6.2.18** (2026-11-29, `site/package.json`): the JWT library behind
   sign-in ID-token verification (`site/src/lib/auth/verify.ts`). None of the v6

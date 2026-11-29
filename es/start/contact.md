@@ -16,6 +16,11 @@ DisabilityWiki está hecho por y para personas con discapacidad. Damos la bienve
 
 ## Maneras de contactarnos
 
+### Comentarios rápidos y anónimos
+
+Responde la [encuesta del sitio](/es/survey/): siete preguntas de opción múltiple,
+opcionales, de unos 2 minutos, y no se guarda nada que te identifique.
+
 ### Consultas generales
 
 **Correo:** contact@disabilitywiki.org

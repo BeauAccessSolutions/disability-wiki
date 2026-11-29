@@ -1,0 +1,225 @@
+---
+// The site survey form, shared by /survey/ and /es/survey/.
+//
+// ZERO-JS: a real <form> that POSTs to /api/survey and lands on a static thank-you
+// (or "didn't record") page. The only script is the native-app gate below and an
+// optional note when the reader sent an empty form.
+//
+// IN THE NATIVE APP the form is swapped for a link to the website, for the same
+// reason as the contribute page: the action is a RELATIVE /api/ path, which under
+// capacitor://localhost hits a route that isn't in the bundle. It also keeps the app
+// itself collecting nothing, so its App Store privacy label stays true.
+//
+// Questions and allowed answers come from src/lib/survey.ts, the same definition the
+// endpoint validates against.
+import { SURVEY_QUESTIONS, type Locale } from '../lib/survey';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const es = locale === 'es';
+
+const CONTACT = 'contact@disabilitywiki.org';
+const webUrl = es ? 'https://disabilitywiki.org/es/survey/' : 'https://disabilitywiki.org/survey/';
+const crisisHref = es ? '/es/crisis/' : '/crisis/';
+const privacyHref = '/privacy/';
+
+const t = es
+  ? {
+      intro:
+        'Ayúdanos a mejorar Disability Wiki. Son 7 preguntas de opción múltiple y toma unos 2 minutos. Todas son opcionales: responde solo las que quieras.',
+      anon: 'Es anónimo.',
+      anonDetail:
+        'Solo sumamos uno al total de cada respuesta que elijas. No guardamos tu dirección IP, no usamos cookies y no guardamos tus respuestas juntas, así que nadie puede saber quién respondió qué.',
+      privacy: 'Política de privacidad',
+      crisis: '¿Estás en crisis? Esta encuesta no se revisa en tiempo real.',
+      crisisLink: 'Busca ayuda inmediata aquí',
+      empty: 'No elegiste ninguna respuesta, así que no se registró nada. Elige al menos una y vuelve a enviar.',
+      submit: 'Enviar respuestas',
+      emailLead: '¿Quieres contarnos algo más? Escríbenos a',
+      emailNote:
+        'El correo no es anónimo: veremos tu dirección. No compartas información médica que no quieras que guardemos, y no lo uses para emergencias.',
+      nativeText:
+        'La encuesta se responde en el sitio web. Ábrela en tu navegador; necesitarás conexión a internet.',
+      nativeLink: 'Abrir la encuesta →',
+    }
+  : {
+      intro:
+        'Help us make Disability Wiki better. It is 7 multiple-choice questions and takes about 2 minutes. Every question is optional, so answer only the ones you want to.',
+      anon: 'It is anonymous.',
+      anonDetail:
+        "We only add one to the total for each answer you pick. We don't store your IP address, we don't use cookies, and we don't keep your answers together, so no one can tell who answered what.",
+      privacy: 'Privacy policy',
+      crisis: "In a crisis? This survey isn't checked in real time.",
+      crisisLink: 'Find help right now',
+      empty: 'You did not pick any answers, so nothing was recorded. Pick at least one and send it again.',
+      submit: 'Send my answers',
+      emailLead: 'Anything else you want to tell us? Email',
+      emailNote:
+        "Email is not anonymous: we will see your address. Please don't send health details you don't want us to hold, and don't use it for emergencies.",
+      nativeText: 'The survey is answered on the website. Open it in your browser; you will need a connection.',
+      nativeLink: 'Open the survey →',
+    };
+---
+
+<script is:inline>
+  if (
+    (window.Capacitor &&
+      typeof window.Capacitor.isNativePlatform === 'function' &&
+      window.Capacitor.isNativePlatform()) ||
+    location.protocol === 'capacitor:'
+  ) {
+    document.documentElement.dataset.dwNative = 'true';
+  }
+</script>
+
+<p>{t.intro}</p>
+<p>
+  <strong>{t.anon}</strong>
+  {t.anonDetail} <a href={privacyHref}>{t.privacy}</a>.
+</p>
+<p class="dw-survey__crisis">
+  {t.crisis} <a href={crisisHref}>{t.crisisLink}</a>.
+</p>
+
+<div class="dw-survey__native" data-pagefind-ignore>
+  <p>{t.nativeText}</p>
+  <a href={webUrl} rel="noopener">{t.nativeLink}</a>
+</div>
+
+<p class="dw-survey__empty" role="alert" hidden>{t.empty}</p>
+<script is:inline>
+  (function () {
+    if (new URLSearchParams(location.search).get('empty') !== '1') return;
+    var note = document.querySelector('.dw-survey__empty');
+    if (note) note.hidden = false;
+  })();
+</script>
+
+<form method="post" action="/api/survey" class="dw-survey" data-pagefind-ignore>
+  <input type="hidden" name="lang" value={locale} />
+  {
+    SURVEY_QUESTIONS.map((q, i) => (
+      <fieldset>
+        <legend>
+          <span class="dw-survey__num">{i + 1}.</span> {q.label[locale]}
+        </legend>
+        <div class="dw-survey__options">
+          {q.answers.map((ans) => (
+            <label>
+              <input type={q.kind === 'one' ? 'radio' : 'checkbox'} name={q.id} value={ans.id} />
+              <span>{ans.label[locale]}</span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+    ))
+  }
+  <button type="submit">{t.submit}</button>
+</form>
+
+<p class="dw-survey__email">
+  {t.emailLead} <a href={`mailto:${CONTACT}`}>{CONTACT}</a>. {t.emailNote}
+</p>
+
+<style>
+  .dw-survey__native {
+    display: none;
+    margin: 2rem 0;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.5rem;
+  }
+  :global([data-dw-native]) .dw-survey__native {
+    display: block;
+  }
+  :global([data-dw-native]) .dw-survey,
+  :global([data-dw-native]) .dw-survey__empty {
+    display: none;
+  }
+  .dw-survey__native p {
+    margin-top: 0;
+  }
+  .dw-survey__native a,
+  .dw-survey button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px; /* ≥44pt touch target, kept when the label wraps */
+    padding: 0.6rem 1.4rem;
+    line-height: 1.3;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--sl-color-black);
+    background: var(--sl-color-accent-high);
+    border: 0;
+    border-radius: 0.4rem;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .dw-survey__crisis {
+    padding: 0.75rem 1rem;
+    border-inline-start: 4px solid var(--sl-color-accent);
+    background: var(--sl-color-gray-6);
+  }
+
+  .dw-survey__empty {
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--sl-color-red);
+    border-radius: 0.4rem;
+    font-weight: 600;
+  }
+
+  .dw-survey {
+    margin: 2rem 0;
+  }
+  .dw-survey fieldset {
+    margin: 0 0 1.25rem;
+    padding: 1rem 1.25rem 1.25rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.5rem;
+  }
+  .dw-survey legend {
+    padding: 0 0.4rem;
+    font-weight: 600;
+    font-size: 1.05rem;
+  }
+  .dw-survey__options {
+    display: grid;
+    gap: 0.25rem;
+    margin-top: 0.5rem;
+  }
+  .dw-survey label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 44px; /* the whole row is the target, not just the box */
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.4rem;
+    cursor: pointer;
+  }
+  .dw-survey label:hover {
+    background: var(--sl-color-gray-6);
+  }
+  .dw-survey input {
+    flex: none;
+    width: 1.35rem;
+    height: 1.35rem;
+    margin: 0;
+    accent-color: var(--sl-color-accent);
+  }
+  .dw-survey input:focus-visible {
+    outline: 3px solid var(--sl-color-accent-high);
+    outline-offset: 2px;
+  }
+  .dw-survey button:focus-visible,
+  .dw-survey__native a:focus-visible {
+    outline: 3px solid var(--sl-color-white);
+    outline-offset: 2px;
+  }
+  .dw-survey__email {
+    color: var(--sl-color-gray-2);
+  }
+</style>

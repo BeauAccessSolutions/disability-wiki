@@ -190,6 +190,49 @@ pageview number to compare against, by design). The action it should trigger is 
 human reading the page against
 [the accuracy discipline](../docs/CLAIMS.md) — not an edit driven by the number.
 
+## The site survey (`/survey/`)
+
+The survey posts to `/api/survey` and uses the **same database and binding**
+(`PAGE_FEEDBACK`) with one more table. Nothing in `wrangler.jsonc` changes.
+
+```sql
+-- site/schema/survey_tally.sql
+CREATE TABLE IF NOT EXISTS survey_tally (
+  survey TEXT NOT NULL, question TEXT NOT NULL, answer TEXT NOT NULL,
+  count INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (survey, question, answer)
+);
+```
+
+One row per answer holding a count. There is no row per response, so one person's
+answers are never linked together, and privacy.md promises exactly that. Questions and
+allowed answers live in `site/src/lib/survey.ts`, which the page and the endpoint share.
+
+**Provision (one command, on the right account; see step 0 above):**
+
+```bash
+npx wrangler d1 execute disability-wiki-feedback --remote --file=site/schema/survey_tally.sql
+```
+
+Until the table exists, every submission lands on `/survey/not-recorded/` (the write
+fails and the reader is told so), never on the thank-you page.
+
+**Read the results:**
+
+```bash
+npx wrangler d1 execute disability-wiki-feedback --remote \
+  --command "SELECT survey, question, answer, count FROM survey_tally
+             ORDER BY survey, question, count DESC"
+```
+
+`question = '_responses'` holds the number of surveys sent per language, which is the
+denominator for every other count in that language. `survey` is `<round>-<lang>`, e.g.
+`2026-12-en`. Bump `SURVEY_ROUND` in `survey.ts` whenever the questions change, so old
+and new counts don't mix.
+
+**What it can't tell you:** anything cross-tabulated ("did disabled respondents find it
+harder?"). That's the privacy design, not a missing query.
+
 ## Known state (2026-07-27)
 
 - Database `disability-wiki-feedback` = `6cdba0c9-0f42-4da1-a991-f1520b9394ef`, in the
