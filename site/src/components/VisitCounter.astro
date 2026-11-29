@@ -1,0 +1,61 @@
+---
+// Visit counter: Cloudflare Web Analytics, loaded only where privacy.md says it may be.
+//
+// WHAT IT IS: a cookieless page-view counter. No cookie, no local storage, no
+// fingerprint, no cross-site ID. It tells us which pages real people read, which
+// Cloudflare's raw request counts cannot (those are mostly bots).
+//
+// WHERE IT NEVER LOADS:
+//   - Crisis pages (EN + es). Decided at build time: the script below is not even
+//     in the HTML of a crisis page. See src/lib/analytics.ts.
+//   - The native app. The app promises to collect nothing, and its App Store
+//     privacy label says so.
+//   - Browsers sending Do Not Track or Global Privacy Control.
+//   - Browsers set to a European time zone. The automatic Cloudflare mode this
+//     replaced skipped EU visitors; the time zone is the closest signal a static
+//     page has, and it is only read here, never sent.
+//
+// Cloudflare's dashboard is in manual ("JS Snippet installation") mode, so this
+// component is the only thing that puts the beacon on a page.
+import { CF_BEACON_TOKEN, isAnalyticsAllowedPath } from '../lib/analytics';
+
+const allowed = isAnalyticsAllowedPath(Astro.locals.starlightRoute.id);
+---
+
+{
+  allowed && (
+    <script is:inline define:vars={{ token: CF_BEACON_TOKEN }}>
+      (function () {
+        try {
+          if (
+            (window.Capacitor &&
+              typeof window.Capacitor.isNativePlatform === 'function' &&
+              window.Capacitor.isNativePlatform()) ||
+            location.protocol === 'capacitor:'
+          )
+            return;
+          if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl === true) return;
+          var tz = '';
+          try {
+            tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+          } catch (e) {}
+          if (
+            tz.indexOf('Europe/') === 0 ||
+            ['Atlantic/Canary', 'Atlantic/Madeira', 'Atlantic/Azores', 'Atlantic/Reykjavik', 'Atlantic/Faroe', 'Asia/Nicosia', 'Asia/Famagusta'].indexOf(tz) !== -1
+          )
+            return;
+          // Belt and braces: never on a crisis URL, even if this script were ever
+          // served there by mistake.
+          if (/^\/(es\/)?crisis(\/|$)/i.test(location.pathname)) return;
+          var s = document.createElement('script');
+          s.defer = true;
+          s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+          s.setAttribute('data-cf-beacon', JSON.stringify({ token: token }));
+          document.head.appendChild(s);
+        } catch (e) {
+          /* counting visits must never break a page */
+        }
+      })();
+    </script>
+  )
+}

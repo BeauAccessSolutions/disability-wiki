@@ -6,6 +6,17 @@ All notable changes to the Disability Wiki project are documented in this file.
 
 ## [Unreleased]
 
+### Security
+- **Analytics brought in line with the privacy policy** (2026-11-29, Cloudflare dashboard +
+  `site/src/components/VisitCounter.astro`, `site/src/lib/analytics.ts`, `privacy.md`):
+  - **Google Analytics removed.** Cloudflare's Google tag gateway had been injecting Google
+    Tag Manager / GA4 into every live page at the edge (a Wiki.js-era leftover), while
+    `privacy.md` said "no analytics". Turned off in the dashboard.
+  - **Cloudflare Web Analytics moved from automatic to manual.** It had been auto-injected
+    on every page for non-EU visitors, crisis pages included. The site now loads it itself,
+    and never on crisis pages (EN + es), in the app, for browsers sending Do Not Track or
+    Global Privacy Control, or for European time zones.
+  - `privacy.md` now describes the visit counter and says plainly what was wrong before.
 ### Changed
 - **Site survey: one more question and two honesty lines** (2026-11-29, `site/src/lib/survey.ts`,
   `site/src/components/SurveyForm.astro`, `privacy.md`): adds "who should a research
