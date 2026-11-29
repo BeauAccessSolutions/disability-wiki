@@ -1,0 +1,7 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import SurveyForm from '../components/SurveyForm.astro';
+---
+<StarlightPage frontmatter={{ title: 'Site survey', description: 'Seven optional, anonymous multiple-choice questions to help us improve Disability Wiki.' }}>
+  <SurveyForm locale="en" />
+</StarlightPage>

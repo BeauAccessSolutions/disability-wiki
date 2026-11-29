@@ -1,0 +1,15 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+---
+<StarlightPage frontmatter={{ title: "Your answers didn't record", description: 'The survey could not save your answers.' }}>
+  <p>
+    Sorry, your answers did not record. That is a problem on our side, not anything
+    you did, and nothing was saved.
+  </p>
+  <p>
+    You can <a href="/survey/">try again later</a>, or email
+    <a href="mailto:contact@disabilitywiki.org">contact@disabilitywiki.org</a>. Email is
+    not anonymous: we will see your address.
+  </p>
+  <p><a href="/">Back to the wiki</a></p>
+</StarlightPage>

@@ -16,6 +16,11 @@ DisabilityWiki is built by and for disabled people. We welcome your questions, s
 
 ## Ways to Reach Us
 
+### Quick, Anonymous Feedback
+
+Take the [site survey](/survey/): seven optional multiple-choice questions, about 2
+minutes, and nothing that identifies you is stored.
+
 ### General Inquiries
 
 **Email:** contact@disabilitywiki.org

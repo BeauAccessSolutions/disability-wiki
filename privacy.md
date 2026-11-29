@@ -1,9 +1,9 @@
 ---
 title: Privacy Policy
-description: "How Disability Wiki handles your privacy: no accounts, no tracking, no ads. The one thing we count, and exactly what it is."
+description: "How Disability Wiki handles your privacy: no accounts, no tracking, no ads. The two things we count, and exactly what they are."
 ---
 
-*Last updated: July 27, 2026*
+*Last updated: November 29, 2026*
 
 Disability Wiki is built on a simple principle: looking up disability rights,
 benefits, or a crisis hotline should never cost you your privacy.
@@ -20,11 +20,14 @@ information about you — on the website or in the app. There are:
 - **No permissions** — the app does not request access to your location, contacts,
   camera, microphone, or any other device data.
 
-## The one thing we count
+## The things we count
+
+There are two, and you never have to touch either one.
+
+### "Was this page helpful?"
 
 At the bottom of most pages there is a question: **"Was this page helpful?"** If you
-answer it, we add one to a running total for that page. That is the only thing on
-this site that sends us anything, and you never have to touch it.
+answer it, we add one to a running total for that page.
 
 **What gets stored is two numbers per page.** For example: `/benefits/us/ssi/` — 41
 yes, 6 no. That is the whole record.
@@ -53,6 +56,32 @@ Someone reading a hotline list does not owe us a review.
 
 If you would rather not answer, don't — nothing on the site changes either way, and
 there is no "remind me later."
+
+### The site survey
+
+The [site survey](/survey/) asks seven multiple-choice questions, such as what
+brought you here and whether anything made the site hard to use. Every question is
+optional.
+
+**What gets stored is a count for each answer.** If you pick "Hard to find things,"
+we add one to the total for that answer. We also add one to the number of surveys
+sent. That is the whole record.
+
+**Your answers are never kept together.** There is no record of one person's set of
+answers, so we cannot tell which answers came from the same person. We can know that
+40 people found the site hard to use, and that 25 people said there was too much
+text, but never whether those were the same people.
+
+The survey stores the same nothing as the page question: **no IP address, no cookie,
+no ID, no time, and no text box.** English and Spanish answers are counted
+separately, so we know which language the survey was answered in, and nothing else
+about you.
+
+**The app never asks.** In the mobile app the survey page only links to the website.
+
+**Email is different.** The survey suggests emailing us if you want to say more. Email
+is not anonymous: we see your email address and whatever you write. Please don't send
+health details you don't want us to keep.
 
 ## Why we count it at all
 
