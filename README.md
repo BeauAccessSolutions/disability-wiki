@@ -14,7 +14,7 @@ A comprehensive, community-driven knowledge base for disability rights, resource
 
 **Live Site**: https://disabilitywiki.org
 **Version**: Wiki.js 2.5.310
-**Repository**: https://github.com/Beaudoin0zach/disability-wiki
+**Repository**: https://github.com/BeauAccessSolutions/disability-wiki
 
 ---
 
@@ -46,7 +46,7 @@ Visit https://disabilitywiki.org to browse the full knowledge base.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Beaudoin0zach/disability-wiki.git
+   git clone https://github.com/BeauAccessSolutions/disability-wiki.git
    cd disability-wiki
    ```
 

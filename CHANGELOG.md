@@ -18,6 +18,12 @@ All notable changes to the Disability Wiki project are documented in this file.
     Global Privacy Control, or for European time zones.
   - `privacy.md` now describes the visit counter and says plainly what was wrong before.
 ### Changed
+- **GitHub links point at the new organisation** (2026-11-29, `site/astro.config.mjs`,
+  `reuse.md` + es, `site/src/pages/contribute/sign-in-required.astro`, `README.md`,
+  `claude.md`/`AGENTS.md`, `QUICK_REFERENCE.md`, `docs/INCIDENT_RESPONSE.md`): the repo moved
+  to `BeauAccessSolutions/disability-wiki`; the header icon, the license and "open an issue"
+  links, and the project docs still named the old owner. Old links redirected, so nothing was
+  broken. Historical changelog entries are left as written.
 - **Site survey: one more question and two honesty lines** (2026-11-29, `site/src/lib/survey.ts`,
   `site/src/components/SurveyForm.astro`, `privacy.md`): adds "who should a research
   section be written for first?" (now 8 questions). The form and the privacy policy now

@@ -73,7 +73,7 @@ Our own crisis pages carry the date they were last reviewed for this reason.
 ## Software
 
 The code that builds this site and the mobile app is separate, and it's
-[MIT licensed](https://github.com/Beaudoin0zach/disability-wiki/blob/main/LICENSE) — no
+[MIT licensed](https://github.com/BeauAccessSolutions/disability-wiki/blob/main/LICENSE) — no
 share-alike condition there.
 
 ## One thing this isn't
@@ -87,5 +87,5 @@ someone's housing, benefits, or safety depends on.
 
 If you're unsure whether something is covered, or you want to do something this page
 doesn't address, ask:
-[open an issue](https://github.com/Beaudoin0zach/disability-wiki/issues). We would
+[open an issue](https://github.com/BeauAccessSolutions/disability-wiki/issues). We would
 rather answer than have you not use it.

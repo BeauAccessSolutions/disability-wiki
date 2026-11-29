@@ -207,7 +207,7 @@ sites. Project-specific facts stay in this repo's memory.
 | Hosting | Cloudflare Pages → project `disability-wiki` (auto-deploys `main`, root `site/`) |
 | Preview build | https://disability-wiki.pages.dev |
 | DNS / cache / TLS | Cloudflare dashboard, zone `disabilitywiki.org` |
-| Source / merge gate | GitHub `Beaudoin0zach/disability-wiki`, CI `.github/workflows/ci.yml` |
+| Source / merge gate | GitHub `BeauAccessSolutions/disability-wiki`, CI `.github/workflows/ci.yml` |
 | Rollback | `git revert` + redeploy, or Cloudflare Pages dashboard deployment-rollback (no fallback origin — droplet decommissioned 2026-07-10; final archive `backups/final-droplet-archive/`) |
 | Maintainer | Zach Beaudoin (@Beaudoin0zach) |
 
