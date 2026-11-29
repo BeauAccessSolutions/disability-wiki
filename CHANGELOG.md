@@ -7,6 +7,14 @@ All notable changes to the Disability Wiki project are documented in this file.
 ## [Unreleased]
 
 ### Security
+- **jose 5.10 → 6.2.18** (2026-11-29, `site/package.json`): the JWT library behind
+  sign-in ID-token verification (`site/src/lib/auth/verify.ts`). None of the v6
+  breaking changes affect our use (RS256 `jwtVerify` with a remote JWKS); the remote
+  JWKS fetch now uses `fetch` on every runtime, including Cloudflare's. All 63 tests
+  pass, including the forged-signature and nonce-mismatch cases, and the Pages
+  Functions bundle compiles with wrangler.
+
+### Security
 - **Astro 6.4 → 7.4.13, Starlight 0.40 → 0.41.11, sharp 0.34 → 0.35.6** (2026-11-29,
   `site/package.json`, `site/astro.config.mjs`): clears every `npm audit` advisory,
   1 critical and several high (Astro AVIF-optimization RCE, devalue, sharp/libvips,
