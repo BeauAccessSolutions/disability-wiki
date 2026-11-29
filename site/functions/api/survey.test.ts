@@ -50,10 +50,10 @@ test('records the responses total plus one count per pick, in one batch, then th
   assert.equal(f.batches.length, 1);
   const args = f.batches[0].map((s) => s.args);
   assert.deepEqual(args, [
-    ['2026-12-en', '_responses', 'all'],
-    ['2026-12-en', 'ease', 'hard'],
-    ['2026-12-en', 'barriers', 'phone'],
-    ['2026-12-en', 'barriers', 'hard-words'],
+    ['2026-12b-en', '_responses', 'all'],
+    ['2026-12b-en', 'ease', 'hard'],
+    ['2026-12b-en', 'barriers', 'phone'],
+    ['2026-12b-en', 'barriers', 'hard-words'],
   ]);
 });
 
@@ -64,7 +64,7 @@ test('Spanish submissions go to their own tally and their own thank-you page', a
     env: { PAGE_FEEDBACK: f.db as never },
   });
   assert.equal(res.headers.get('location'), '/es/survey/thanks/');
-  assert.equal(f.batches[0][0].args[0], '2026-12-es');
+  assert.equal(f.batches[0][0].args[0], '2026-12b-es');
 });
 
 test('nothing stored identifies the reader: only survey, question, answer', async () => {

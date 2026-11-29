@@ -28,10 +28,13 @@ const privacyHref = '/privacy/';
 const t = es
   ? {
       intro:
-        'Ayúdanos a mejorar Disability Wiki. Son 7 preguntas de opción múltiple y toma unos 2 minutos. Todas son opcionales: responde solo las que quieras.',
+        'Ayúdanos a mejorar Disability Wiki. Son 8 preguntas de opción múltiple y toma unos 2 minutos. Todas son opcionales: responde solo las que quieras.',
       anon: 'Es anónimo.',
       anonDetail:
         'Solo sumamos uno al total de cada respuesta que elijas. No guardamos tu dirección IP, no usamos cookies y no guardamos tus respuestas juntas, así que nadie puede saber quién respondió qué.',
+      noWithdraw:
+        'Por eso mismo, una vez que envías tus respuestas no podemos encontrarlas ni borrarlas.',
+      results: 'Publicaremos en este sitio lo que aprendamos y lo que cambiemos gracias a la encuesta.',
       privacy: 'Política de privacidad',
       crisis: '¿Estás en crisis? Esta encuesta no se revisa en tiempo real.',
       crisisLink: 'Busca ayuda inmediata aquí',
@@ -46,10 +49,12 @@ const t = es
     }
   : {
       intro:
-        'Help us make Disability Wiki better. It is 7 multiple-choice questions and takes about 2 minutes. Every question is optional, so answer only the ones you want to.',
+        'Help us make Disability Wiki better. It is 8 multiple-choice questions and takes about 2 minutes. Every question is optional, so answer only the ones you want to.',
       anon: 'It is anonymous.',
       anonDetail:
         "We only add one to the total for each answer you pick. We don't store your IP address, we don't use cookies, and we don't keep your answers together, so no one can tell who answered what.",
+      noWithdraw: 'For the same reason, once you send your answers we cannot find them or delete them.',
+      results: 'We will post what we learn, and what we change because of it, on this site.',
       privacy: 'Privacy policy',
       crisis: "In a crisis? This survey isn't checked in real time.",
       crisisLink: 'Find help right now',
@@ -77,8 +82,9 @@ const t = es
 <p>{t.intro}</p>
 <p>
   <strong>{t.anon}</strong>
-  {t.anonDetail} <a href={privacyHref}>{t.privacy}</a>.
+  {t.anonDetail} {t.noWithdraw} <a href={privacyHref}>{t.privacy}</a>.
 </p>
+<p>{t.results}</p>
 <p class="dw-survey__crisis">
   {t.crisis} <a href={crisisHref}>{t.crisisLink}</a>.
 </p>

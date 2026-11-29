@@ -59,7 +59,7 @@ there is no "remind me later."
 
 ### The site survey
 
-The [site survey](/survey/) asks seven multiple-choice questions, such as what
+The [site survey](/survey/) asks eight multiple-choice questions, such as what
 brought you here and whether anything made the site hard to use. Every question is
 optional.
 
@@ -76,6 +76,9 @@ The survey stores the same nothing as the page question: **no IP address, no coo
 no ID, no time, and no text box.** English and Spanish answers are counted
 separately, so we know which language the survey was answered in, and nothing else
 about you.
+
+**Answers can't be taken back.** Because nothing links an answer to you, we have no
+way to find your answers and remove them after you send them.
 
 **The app never asks.** In the mobile app the survey page only links to the website.
 
