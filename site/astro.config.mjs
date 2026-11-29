@@ -1,12 +1,20 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import { unified } from '@astrojs/markdown-remark';
 import starlight from '@astrojs/starlight';
 import sidebar from './src/sidebar.json' with { type: 'json' };
 import { remarkStripLeadingH1 } from './src/remark-strip-h1.mjs';
 import { remarkHeadingIds } from './src/remark-heading-ids.mjs';
 
 export default defineConfig({
-  markdown: { remarkPlugins: [remarkStripLeadingH1, remarkHeadingIds] },
+  // Astro 7 defaults to the Sätteri Markdown pipeline; our remark plugins (and the
+  // smartypants-before-plugins ordering they rely on) need the unified pipeline.
+  markdown: {
+    processor: unified({ remarkPlugins: [remarkStripLeadingH1, remarkHeadingIds] }),
+  },
+  // Astro 7 changed the default to 'jsx', which strips spaces between inline
+  // elements. Keep the Astro 6 HTML-aware behaviour so rendered text is unchanged.
+  compressHTML: true,
   site: 'https://disabilitywiki.org',
   redirects: {
     '/home': '/',
