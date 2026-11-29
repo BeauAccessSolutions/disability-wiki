@@ -6,6 +6,17 @@ All notable changes to the Disability Wiki project are documented in this file.
 
 ## [Unreleased]
 
+### Security
+- **Astro 6.4 → 7.4.13, Starlight 0.40 → 0.41.11, sharp 0.34 → 0.35.6** (2026-11-29,
+  `site/package.json`, `site/astro.config.mjs`): clears every `npm audit` advisory,
+  1 critical and several high (Astro AVIF-optimization RCE, devalue, sharp/libvips,
+  vite, js-yaml, …), down to **0 vulnerabilities**. The site keeps the remark pipeline
+  (`unified()`) and Astro 6 whitespace handling (`compressHTML: true`). Rendered output
+  is unchanged across all 1,134 pages except quote marks: 609 wrong-way smart quotes
+  are now correct and 44 straight quotes are now curly. Node is pinned to 22.23.5
+  (`site/.nvmrc`, used by CI) because Astro 7.4 needs ≥ 22.23.4. Starlight stays on
+  0.41 because 0.42+ drops Safari < 17 and the iOS app supports back to iOS 15.
+
 ### Changed
 - **Claims ledger records the June crisis-number results** (2026-11-29,
   [`docs/CLAIMS.md`](docs/CLAIMS.md)): Nigeria's She Writes Woman line (0800 800 2000)
