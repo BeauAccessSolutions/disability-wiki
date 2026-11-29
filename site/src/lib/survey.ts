@@ -16,7 +16,7 @@
 // Changing a question or an answer id changes what the counts mean. Bump SURVEY_ROUND
 // when the questions change so old and new counts are not silently mixed.
 
-export const SURVEY_ROUND = '2026-12';
+export const SURVEY_ROUND = '2026-12b';
 
 export type Locale = 'en' | 'es';
 
@@ -135,6 +135,26 @@ export const SURVEY_QUESTIONS: SurveyQuestion[] = [
       a('yes', 'Yes', 'Sí'),
       a('maybe', 'Maybe', 'Tal vez'),
       a('no', 'No', 'No'),
+    ],
+  },
+  {
+    id: 'research-for',
+    kind: 'one',
+    label: {
+      en: 'If we build that research section, who should it be written for first?',
+      es: 'Si creamos esa sección de investigación, ¿para quién debería escribirse primero?',
+    },
+    answers: [
+      a('disabled-people', 'Disabled people', 'Personas con discapacidad'),
+      a('family', 'Family, friends and supporters', 'Familiares, amistades y personas de apoyo'),
+      a('students', 'Students', 'Estudiantes'),
+      a('researchers', 'Researchers', 'Investigadores'),
+      a(
+        'professionals',
+        'Professionals who work with disabled people',
+        'Profesionales que trabajan con personas con discapacidad'
+      ),
+      a('unsure', 'Not sure', 'No estoy seguro/a'),
     ],
   },
   {

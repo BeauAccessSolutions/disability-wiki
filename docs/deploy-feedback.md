@@ -227,7 +227,7 @@ npx wrangler d1 execute disability-wiki-feedback --remote \
 
 `question = '_responses'` holds the number of surveys sent per language, which is the
 denominator for every other count in that language. `survey` is `<round>-<lang>`, e.g.
-`2026-12-en`. Bump `SURVEY_ROUND` in `survey.ts` whenever the questions change, so old
+`2026-12b-en`. Bump `SURVEY_ROUND` in `survey.ts` whenever the questions change, so old
 and new counts don't mix.
 
 **What it can't tell you:** anything cross-tabulated ("did disabled respondents find it
