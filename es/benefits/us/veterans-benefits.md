@@ -184,7 +184,7 @@ Para veteranos gravemente heridos de Irak/Afganistán:
 
 **Qué es**: Pago directo para modificaciones de la vivienda con fines de accesibilidad
 
-**Monto**: Hasta $126,526 (año fiscal 2026) para veteranos elegibles
+**Monto**: Hasta $133,042 para el año fiscal 2027 (vigente desde el 1 de octubre de 2026). La subvención relacionada de **Adaptación Especial de la Vivienda (Special Home Adaptation, SHA)**, para un grupo más limitado de discapacidades, como la pérdida o pérdida del uso de ambas manos o ciertas quemaduras graves, es de hasta $26,654 para el año fiscal 2027. El VA ajusta ambas cada octubre; [consulta los montos actuales en VA.gov](https://www.va.gov/housing-assistance/disability-housing-grants/).
 
 **Elegibilidad**:
 - Discapacidad relacionada con el servicio que afecta la movilidad o la capacidad de vivir de forma independiente
@@ -201,10 +201,10 @@ Para veteranos gravemente heridos de Irak/Afganistán:
 
 ### Subvención de Adaptación de Residencia Temporal (TRA)
 
-Para veteranos que aún no están listos para modificaciones permanentes de la vivienda:
-- Hasta $50,961 (año fiscal 2026)
-- Para modificaciones temporales o ajustes de alquiler
-- Se puede usar una vez mientras se busca vivienda permanente
+Para veteranos que viven temporalmente en la casa de un familiar que necesita cambios para satisfacer sus necesidades (no tienes que ser dueño de la casa):
+- Hasta $53,585 para el año fiscal 2027 si calificas para una subvención SAH, o hasta $9,568 si calificas para una subvención SHA
+- Paga la adaptación de la casa del familiar donde te estás quedando
+- Debes calificar para una subvención SAH o SHA para recibir una subvención TRA
 
 ## Servicios y prestaciones adicionales del VA
 

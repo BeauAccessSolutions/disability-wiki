@@ -184,7 +184,7 @@ For seriously injured veterans from Iraq/Afghanistan:
 
 **What it is**: Direct payment for home modifications for accessibility
 
-**Amount**: Up to $126,526 (FY2026) for eligible veterans
+**Amount**: Up to $133,042 for FY2027 (effective October 1, 2026). The related **Special Home Adaptation (SHA)** grant, for a narrower set of disabilities such as loss or loss of use of both hands or certain severe burns, is up to $26,654 for FY2027. VA adjusts both every October; [check the current amounts at VA.gov](https://www.va.gov/housing-assistance/disability-housing-grants/).
 
 **Eligibility**:
 - Service-connected disability affecting mobility or ability to live independently
@@ -201,10 +201,10 @@ For seriously injured veterans from Iraq/Afghanistan:
 
 ### Temporary Residence Adaptation Grant (TRA)
 
-For veterans not yet ready for permanent home modifications:
-- Up to $50,961 (FY2026)
-- For temporary modifications or rental adjustments
-- Can be used once while seeking permanent housing
+For veterans living temporarily in a family member's home that needs changes to meet their needs (you don't have to own the home):
+- Up to $53,585 for FY2027 if you qualify for an SAH grant, or up to $9,568 if you qualify for an SHA grant
+- Pays to adapt the family member's home where you're staying
+- You must qualify for an SAH or SHA grant to get a TRA grant
 
 ## Additional VA Services and Benefits
 
