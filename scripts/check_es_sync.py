@@ -26,6 +26,7 @@ NON_CONTENT = {
     "site", "scripts", "docs", "backups", "app", "node_modules", "es",
     ".git", ".github", ".claude", ".agents", ".codex",
     "page-review-2026-06-05", "_desktop_inbox",
+    "data",  # data files (creators.yaml, catalogue export), not pages
 }
 
 

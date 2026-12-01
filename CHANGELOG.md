@@ -6,6 +6,14 @@ All notable changes to the Disability Wiki project are documented in this file.
 
 ## [Unreleased]
 
+### Added
+- **Catalogue export for a future reading section** (2026-12-01, `data/catalogue/`): 558
+  catalog-checked books on disability (1970 to present), 28 research-map lanes by name, and
+  132 placements of books on lanes. It is a generated export of a privately kept working
+  catalogue: only checked rows and public columns; drafts, to-do notes and unreviewed lane
+  arguments stay out. Nothing is built into the site from it yet. `data/` is now skipped by
+  the link, Spanish-sync and accessibility checks, since it holds data, not pages.
+
 ### Security
 - **Analytics brought in line with the privacy policy** (2026-11-29, Cloudflare dashboard +
   `site/src/components/VisitCounter.astro`, `site/src/lib/analytics.ts`, `privacy.md`):
