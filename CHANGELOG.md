@@ -7,6 +7,12 @@ All notable changes to the Disability Wiki project are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **Schneider Family Book Award winners on the book list** (2026-12-01, `media/books.md` +
+  es): the 70 winners from 2004 to 2026, listed under Young Adult (23), Middle Grade (25)
+  and Picture Books (22). Winner status was checked against the American Library
+  Association's award page and its press releases; the association's page mislabels four
+  honor books as winners, and the releases settle those. No *Own voices* label is applied:
+  the award is for the portrayal, not the author's identity.
 - **Catalogue export for a future reading section** (2026-12-01, `data/catalogue/`): 558
   catalog-checked books on disability (1970 to present), 28 research-map lanes by name, and
   132 placements of books on lanes. It is a generated export of a privately kept working
