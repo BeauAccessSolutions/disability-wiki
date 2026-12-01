@@ -29,6 +29,7 @@ EXCLUDE_DIRS = {
     'page-review-2026-06-05', # point-in-time review snapshot
     'resources',              # generated assets
     'disability-wiki',        # legacy/empty export dir
+    'data',                   # data files (creators.yaml, catalogue export), not pages
 }
 
 # Asset/file links are not page links; never flag these as "broken pages".

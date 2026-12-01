@@ -20,7 +20,7 @@ import os, re, subprocess, sys
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
 SUMMARY = '--summary' in sys.argv
 SKIP = ('backups/', '.claude/', 'docs/', 'node_modules/', 'archetypes/', 'content/',
-        'page-review-2026-06-05/', 'scripts/')
+        'page-review-2026-06-05/', 'scripts/', 'data/')
 
 def target_files():
     if args:
