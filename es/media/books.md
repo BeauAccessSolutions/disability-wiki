@@ -27,6 +27,8 @@ Esta lista prioriza las **voces propias (Own Voices)** (personas autoras con dis
 - *Sur Global* — autoría o ambientación fuera del entorno occidental/anglófono
 - *Esencial* — un buen punto de partida
 
+Las notas de las entradas agregadas desde diciembre de 2026 se escribieron a partir de descripciones de editoriales y catálogos de bibliotecas, no de la lectura de cada libro. Una entrada sin la etiqueta *Voz propia* solo significa que no hemos confirmado una declaración pública de la persona autora; no afirma que la persona autora no tenga una discapacidad.
+
 ---
 
 ## Contenido
@@ -153,6 +155,26 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **Ugly Laws: Disability in Public** – Susan Schweik. Historia de las leyes que criminalizaron la presencia de las personas con discapacidad en público.
 
+- **The Willowbrook Wars** – David J. Rothman y Sheila M. Rothman (1984). El esfuerzo por cerrar la Willowbrook State School en Staten Island y devolver a sus 5,400 residentes a comunidades de Nueva York, desde una denuncia televisiva de 1972 hasta tres años en un tribunal federal.
+
+- **By Trust Betrayed: Patients, Physicians, and the License to Kill in the Third Reich** – Hugh Gregory Gallagher (1990). Un relato, basado en documentos nazis capturados, del programa con el que médicos del Tercer Reich mataron a sus pacientes con enfermedades crónicas y discapacidades. *Aviso de contenido: asesinato masivo de personas con discapacidad.*
+
+- **Inventing the Feeble Mind: A History of Mental Retardation in the United States** – James W. Trent Jr. (1994). Cómo, desde la década de 1840, médicos y reformadores estadounidenses llegaron a tratar la discapacidad intelectual como un problema social y encerraron a cientos de miles de personas en instituciones y escuelas "especiales". El título usa el lenguaje de la época que estudia.
+
+- **War Against the Weak: Eugenics and America's Campaign to Create a Master Race** – Edwin Black (2003). Una historia del movimiento eugenésico estadounidense y de las políticas de esterilización que produjo.
+
+- **Unspeakable: The Story of Junius Wilson** – Susan Burch y Hannah Joyner (2007). La vida de un hombre sordo afroamericano nacido en el Sur de las leyes Jim Crow que, sin tener una enfermedad mental, estuvo recluido casi toda su vida en un hospital estatal de Carolina del Norte.
+
+- **Three Generations, No Imbeciles: Eugenics, the Supreme Court, and Buck v. Bell** – Paul A. Lombardo (2008). Los hechos detrás de *Buck v. Bell*, el caso de la Corte Suprema de la década de 1920 que avaló la ley de esterilización obligatoria de Virginia. Complementa a *Imbeciles*, más arriba.
+
+- **The Boys in the Bunkhouse: Servitude and Salvation in the Heartland** – Dan Barry (2016). Un reportaje sobre un grupo de trabajadores con discapacidades del desarrollo en Iowa a quienes se obligó a trabajar durante 25 años casi sin salario, y sobre las personas defensoras que ayudaron a liberarlos.
+
+- **From Asylum to Prison: Deinstitutionalization and the Rise of Mass Incarceration after 1945** – Anne E. Parsons (2018). Sostiene que el manicomio no murió con la desinstitucionalización: muchas de sus estructuras se convirtieron en prisiones, y las prisiones pasaron a encerrar a personas que antes habrían sido enviadas a un manicomio.
+
+- **Asperger's Children: The Origins of Autism in Nazi Vienna** – Edith Sheffer (2018). Una historia del trabajo del psiquiatra infantil Hans Asperger bajo la psiquiatría nazi y de su relación con uno de los centros de exterminio del Reich para niñas y niños con discapacidad. *Aviso de contenido: asesinato de niñas y niños con discapacidad.*
+
+- **Decarcerating Disability: Deinstitutionalization and Prison Abolition** – Liat Ben-Moshe (2020). Conecta el cierre de instituciones para personas con discapacidad y de hospitales psiquiátricos, la mayor salida de centros de encierro del siglo XX, con los debates actuales sobre la abolición de las prisiones.
+
 #### Historia global
 
 - **Disability in the Global South** – Shaun Grech y Karen Soldatic (eds.). Perspectivas críticas sobre la discapacidad en los contextos de la mayoría del mundo. *Sur Global.*
@@ -221,6 +243,8 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **The Pretty One: On Life, Pop Culture, Disability, and Other Reasons to Fall in Love with Me** – Keah Brown (2019). Ensayos cálidos y divertidos sobre ser negra y tener una discapacidad, de la creadora del hashtag #DisabledAndCute. Rechaza de plano los relatos de inspiración y lástima. *Voz propia.*
 
+- **I Raise My Eyes to Say Yes** – Ruth Sienkiewicz-Mercer y Steven B. Kaplan (1989). La autobiografía de una activista por los derechos de las personas con discapacidad que tenía parálisis cerebral, escrita junto con Kaplan. *Voz propia.*
+
 ### Enfermedad crónica
 
 - **Mean Baby** – Selma Blair (2022). Memoria honesta y sin tapujos sobre la vida con esclerosis múltiple, la adicción y el autodescubrimiento. Blair llama a su diagnóstico de EM una "salvación sorprendente" y "aborda su EM de forma cruda y conmovedora". *Voz propia.*
@@ -249,6 +273,18 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **Touching the Rock** – John Hull. *Voz propia.*
 
+- **Planet of the Blind** – Stephen Kuusisto (1998). Las memorias de un escritor legalmente ciego desde su nacimiento, a quien criaron para negar su ceguera y que pasó gran parte de su vida haciéndose pasar por vidente antes de adoptar un bastón blanco y luego un perro guía. *Voz propia.*
+
+- **Sight Unseen** – Georgina Kleege (1999). Legalmente ciega desde los once años, Kleege describe lo que puede y no puede ver, y examina cómo el cine y la literatura han retratado a las personas ciegas. *Voz propia.*
+
+- **Cockeyed: A Memoir** – Ryan Knighton (2006). Las memorias de un escritor canadiense sobre su ceguera por retinosis pigmentaria. *Voz propia.*
+
+- **There Plant Eyes: A Personal and Cultural History of Blindness** – M. Leona Godin (2021). Una historia personal y cultural de la ceguera, que incluye cómo se ha representado a las personas ciegas en la literatura y el arte.
+
+- **Being Seen: One Deafblind Woman's Fight to End Ableism** – Elsa Sjunneson (2021). Una escritora y crítica de medios sordociega escribe sobre el capacitismo y sobre cómo se representa la discapacidad en los medios. *Voz propia.*
+
+- **The Country of the Blind: A Memoir at the End of Sight** – Andrew Leland (2023). Leland está a medio camino de perder la vista por retinosis pigmentaria. Explora lo que significará la ceguera, en lo físico y más allá, antes de que llegue. *Voz propia.*
+
 ### Neurodivergencia
 
 - **Thinking in Pictures** – Temple Grandin. Memoria clásica sobre el autismo. *Voz propia.*
@@ -273,11 +309,25 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **Madness: A Bipolar Life** – Marya Hornbacher. *Voz propia.*
 
+- **On Our Own: Patient-Controlled Alternatives to the Mental Health System** – Judi Chamberlin (1978). Un libro sobre la psiquiatría y sus alternativas, escrito desde el punto de vista de una paciente y surgido del movimiento de liberación de pacientes psiquiátricos de los años setenta. *Voz propia.*
+
+- **The Loony-Bin Trip** – Kate Millett (1990). El relato de Millett sobre su diagnóstico de psicosis maníaco-depresiva, su decisión de dejar la medicación y su internación en un hospital psiquiátrico en Irlanda. *Voz propia.* *Aviso de contenido: internación involuntaria.*
+
+- **Call Me Crazy: Stories from the Mad Movement** – Irit Shimrat (1997). El recorrido de Shimrat de paciente psiquiátrica a activista, entrelazado con otras voces de veinte años del movimiento antipsiquiátrico en Canadá. *Voz propia.*
+
+- **The Center Cannot Hold: My Journey Through Madness** – Elyn R. Saks (2007). Las memorias de una profesora de derecho sobre vivir con esquizofrenia, desde que empezó a oír voces en la adolescencia hasta su vida adulta y su carrera. *Voz propia.* *Aviso de contenido: intentos de suicidio.*
+
 ### Intelectual y del desarrollo
 
 - **Count Us In: Growing Up with Down Syndrome** – Jason Kingsley y Mitchell Levitz. *Voz propia.*
 
 - **Lost in a Desert World: The Autobiography of Roland Johnson** – Roland Johnson, según lo contó a Karl Williams (1999). La historia de vida de un autogestor que pasó 13 años institucionalizado en Pennhurst, fue liberado tras el litigio *Halderman v. Pennhurst* y llegó a ser cofundador de Self-Advocates Becoming Empowered (SABE). Un texto fundacional, en primera persona, del movimiento de autodefensa. *Voz propia.* *NC: institucionalización, abuso.*
+
+- **We Can Speak for Ourselves: Self-Advocacy by Mentally Handicapped People** – Paul Williams y Bonnie Shoultz (1982). Un libro temprano sobre los grupos de autogestión de personas con discapacidad intelectual. El título usa el lenguaje de su época.
+
+- **New Voices: Self-Advocacy by People with Disabilities** – Gunnar Dybwad y Hank Bersani Jr., eds. (1996). Una colección editada sobre la autogestión y la actividad política de personas con discapacidad intelectual.
+
+- **On the Margins of Citizenship: Intellectual Disability and Civil Rights in Twentieth-Century America** – Allison C. Carey (2009). Una historia sociológica de la lucha por los derechos civiles de las personas con discapacidad intelectual, y de cómo familias, autogestores y profesionales pelearon por visiones distintas de esos derechos.
 
 ---
 
