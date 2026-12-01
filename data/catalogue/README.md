@@ -14,7 +14,8 @@
 
 - Rows below the threshold.
 - Laws and court cases, until each has a primary source for what it says.
-- The columns `provenance`, `note` and `what_to_check`.
+- The columns `provenance`, `note`, `creator_detail` and `what_to_check`.
+- Links on hosts nobody has vetted. A link is exported only when `url_kind` is doi, publisher, repository, government or catalog. A row without a link still has its `catalog_record`.
 - Lane arguments that have not been reviewed. Their lanes are listed by name only.
 - Reading progress: the statuses "reading" and "read" are exported as `catalog-checked`.
 
@@ -22,4 +23,6 @@
 
 **How to describe these lists in public.** They were drafted or gathered with the help of an AI model and then checked as described above. Call them starting lists, not the field.
 
-Columns in `works.csv`: id, type, title, title_original, title_lang, title_translit, title_gloss, creators, creator_role, year_published, period_covered, publisher_or_venue, shelf, region, language_of_work, status, status_note, catalog_record, url, url_last_checked, url_archive, free_to_read, ia_lending, ia_lending_checked.
+**Authors.** `creators` is written given name first, with a semicolon between names. `creator_sort` holds the first creator's family name where it is known, and is empty where it is not. `language_of_work` uses language codes separated by semicolons.
+
+Columns in `works.csv`: id, type, title, title_original, title_lang, title_translit, title_gloss, creators, creator_role, creator_sort, year_published, period_covered, publisher_or_venue, shelf, region, language_of_work, status, status_note, catalog_record, url, url_kind, url_last_checked, url_archive, free_to_read, ia_lending, ia_lending_checked.

@@ -14,11 +14,13 @@ All notable changes to the Disability Wiki project are documented in this file.
   honor books as winners, and the releases settle those. No *Own voices* label is applied:
   the award is for the portrayal, not the author's identity.
 - **Catalogue export, second release** (2026-12-01, `data/catalogue/`): 659 works (was 558),
-  228 lane placements (was 132), and three new columns: `catalog_record`, `ia_lending`,
-  `ia_lending_checked`. The 101 new rows are the first with a region (Brazil, China, Sri
-  Lanka, Mexico, India and others) and include articles, theses and chapters. They were
-  checked for existence against a catalog record; their author and venue text is as the
-  web search gave it and is not yet normalized. Still data only; no page is built from it.
+  228 lane placements (was 132), and five new columns: `catalog_record`, `creator_sort`,
+  `url_kind`, `ia_lending`, `ia_lending_checked`. The 101 new rows are the first with a
+  region (Brazil, China, Sri Lanka, Mexico, India and others) and include articles, theses
+  and chapters; they were checked for existence against a catalog record, not read.
+  Creators are now written given name first with `; ` between names (this changes the 558
+  earlier rows too), languages are codes, and a link is exported only when it points to a
+  publisher, an institutional repository, a catalog or a DOI. Still data only.
 - **Catalogue export for a future reading section** (2026-12-01, `data/catalogue/`): 558
   catalog-checked books on disability (1970 to present), 28 research-map lanes by name, and
   132 placements of books on lanes. It is a generated export of a privately kept working
