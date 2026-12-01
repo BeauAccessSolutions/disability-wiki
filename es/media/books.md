@@ -55,9 +55,11 @@ Esta lista prioriza las **voces propias (Own Voices)** (personas autoras con dis
   - [Jóvenes adultos contemporáneo](#jóvenes-adultos-contemporáneo)
   - [Fantasía y ciencia ficción para jóvenes adultos](#fantasía-y-ciencia-ficción-para-jóvenes-adultos)
   - [Antologías para jóvenes adultos](#antologías-para-jóvenes-adultos)
+  - [Ganadores del Schneider Family Book Award: adolescentes](#ganadores-del-schneider-family-book-award-adolescentes)
 - [Lectores intermedios (middle grade)](#lectores-intermedios-middle-grade)
 - [Libros infantiles](#libros-infantiles)
   - [Libros ilustrados](#libros-ilustrados)
+  - [Ganadores del Schneider Family Book Award: niñas y niños pequeños](#ganadores-del-schneider-family-book-award-niñas-y-niños-pequeños)
   - [Primeros lectores](#primeros-lectores)
   - [Novelas gráficas](#novelas-gráficas)
 - [Poesía](#poesía)
@@ -373,6 +375,34 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **Unbroken: 13 Stories Starring Disabled Teens** – ed. Marieke Nijkamp. Relatos cortos de distintos géneros, todos de personas autoras con discapacidad y todos con protagonistas adolescentes con discapacidad. Fantasía, ciencia ficción, contemporáneo: desde una chica autista que entra a la secundaria hasta una esgrimista usuaria de silla de ruedas en la Francia de los mosqueteros. *Voz propia.*
 
+### Ganadores del Schneider Family Book Award: adolescentes
+
+La American Library Association (Asociación de Bibliotecas de Estados Unidos) otorga cada año el [Schneider Family Book Award](https://www.ala.org/awards/books-media/schneider-family-book-award) a libros que retratan la experiencia de la discapacidad para lectores jóvenes. Estos son los ganadores para adolescentes, del más reciente al más antiguo. El premio reconoce cómo el libro retrata la discapacidad; no significa que la persona autora tenga una discapacidad, así que aquí no se implica la etiqueta *Voz propia*. Los títulos aparecen en inglés, el idioma en que se premiaron.
+
+- **Whale Eyes** – James Robinson (2026).
+- **Chronically Dolores** – Maya Van Wagenen (2025).
+- **Forever Is Now** – Mariama J. Lockington (2024).
+- **The Words We Keep** – Erin Stewart (2023).
+- **Words in My Hands** – Asphyxia (2022).
+- **This Is My Brain in Love** – I. W. Gregorio (2021).
+- **Cursed** – Karol Ruth Silverstein (2020).
+- **Anger Is a Gift** – Mark Oshiro (2019).
+- **You're Welcome, Universe** – Whitney Gardner (2018).
+- **When We Collided** – Emery Lord (2017).
+- **The Unlikely Hero of Room 13B** – Teresa Toten (2016).
+- **Girls Like Us** – Gail Giles (2015).
+- **Rose Under Fire** – Elizabeth Wein (2014).
+- **Somebody, Please Tell Me Who I Am** – Harry Mazer and Peter Lerangis (2013).
+- **The Running Dream** – Wendelin Van Draanen (2012).
+- **Five Flavors of Dumb** – Antony John (2011).
+- **Marcelo in the Real World** – Francisco X. Stork (2010).
+- **Jerk, California** – Jonathan Friesen (2009).
+- **Hurt Go Happy** – Ginny Rorby (2008).
+- **Small Steps** – Louis Sachar (2007).
+- **Under the Wolf, Under the Dog** – Adam Rapp (2006).
+- **My Thirteenth Winter: A Memoir** – Samantha Abeel (2005).
+- **Things Not Seen** – Andrew Clements (2004).
+
 ---
 
 ## Lectores intermedios (middle grade)
@@ -395,6 +425,36 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **A Time to Dance** – Padma Venkatraman (2014). Una novela en verso sobre Veda, una bailarina clásica de Bharatanatyam en la India que reaprende a bailar con una pierna protésica tras una amputación. Trata la discapacidad como una vida plena, no como una tragedia. ~de 10 a 14 años. *Sur Global.*
 
+### Ganadores del Schneider Family Book Award: lectores intermedios
+
+La American Library Association (Asociación de Bibliotecas de Estados Unidos) otorga cada año el [Schneider Family Book Award](https://www.ala.org/awards/books-media/schneider-family-book-award) a libros que retratan la experiencia de la discapacidad para lectores jóvenes. Estos son los ganadores para lectores intermedios, del más reciente al más antiguo. El premio reconoce cómo el libro retrata la discapacidad; no significa que la persona autora tenga una discapacidad, así que aquí no se implica la etiqueta *Voz propia*. Los títulos aparecen en inglés, el idioma en que se premiaron.
+
+- **Where Only Storms Grow** – Alyssa Colman (2026).
+- **Popcorn** – Rob Harrell (2025).
+- **The Fire, the Water, and Maudie McGinn** – Sally J. Pla (2024).
+- **Wildoak** – C. C. Harrington (2023).
+- **A Bird Will Soar** – Alison Green Myers (2022).
+- **Show Me a Sign** – Ann Clare LeZotte (2021).
+- **Song for a Whale** – Lynne Kelly (2020).
+- **The Truth as Told by Mason Buttle** – Leslie Connor (2019).
+- **Macy McMillan and the Rainbow Goddess** – Shari Green (2018).
+- **As Brave As You** – Jason Reynolds (2017).
+- **Fish in a Tree** – Lynda Mullaly Hunt (2016).
+- **The War That Saved My Life** – Kimberly Brubaker Bradley (2016).
+- **Rain Reign** – Ann M. Martin (2015).
+- **Handbook for Dragon Slayers** – Merrie Haskell (2014).
+- **A Dog Called Homeless** – Sarah Lean (2013).
+- **Close to Famous** – Joan Bauer (2012).
+- **Wonderstruck** – Brian Selznick (2012).
+- **After Ever After** – Jordan Sonnenblick (2011).
+- **Anything But Typical** – Nora Raleigh Baskin (2010).
+- **Waiting for Normal** – Leslie Connor (2009).
+- **Reaching for Sun** – Tracie Vaughn Zimmer (2008).
+- **Rules** – Cynthia Lord (2007).
+- **Tending to Grace** – Kimberly Newton Fusco (2006).
+- **Becoming Naomi León** – Pam Muñoz Ryan (2005).
+- **A Mango Shaped Space** – Wendy Mass (2004).
+
 ---
 
 ## Libros infantiles
@@ -408,6 +468,33 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 - **My Brother Charlie** – Holly Robinson Peete y Ryan Peete.
 
 - **Emmanuel's Dream** – Laurie Ann Thompson. Ciclista ghanés nacido con una sola pierna. *Sur Global.*
+### Ganadores del Schneider Family Book Award: niñas y niños pequeños
+
+La American Library Association (Asociación de Bibliotecas de Estados Unidos) otorga cada año el [Schneider Family Book Award](https://www.ala.org/awards/books-media/schneider-family-book-award) a libros que retratan la experiencia de la discapacidad para lectores jóvenes. Estos son los ganadores para niñas y niños pequeños, del más reciente al más antiguo. El premio reconoce cómo el libro retrata la discapacidad; no significa que la persona autora tenga una discapacidad, así que aquí no se implica la etiqueta *Voz propia*. Los títulos aparecen en inglés, el idioma en que se premiaron.
+
+- **Wanda Hears the Stars** (2026).
+- **A Little Like Magic** – Sarah Kurpiel (2025).
+- **Henry, Like Always** – Jenn Bailey (2024).
+- **Listen: How Evelyn Glennie, a Deaf Girl, Changed Percussion** – Shannon Stocker (2023).
+- **My City Speaks** – Darren Lebeuf (2022).
+- **I Talk Like a River** – Jordan Scott (2021).
+- **Just Ask! Be Different, Be Brave, Be You** – Sonia Sotomayor (2020).
+- **Rescue and Jessica: A Life-Changing Friendship** – Jessica Kensky and Patrick Downes (2019).
+- **Silent Days, Silent Dreams** – Allen Say (2018).
+- **Six Dots: A Story of Young Louis Braille** – Jen Bryant (2017).
+- **Emmanuel's Dream: The True Story of Emmanuel Ofosu Yeboah** – Laurie Ann Thompson (2016).
+- **A Boy and a Jaguar** – Alan Rabinowitz (2015).
+- **A Splash of Red: The Life and Art of Horace Pippin** – Jen Bryant (2014).
+- **Back to Front and Upside Down** – Claire Alexander (2013).
+- **The Pirate of Kindergarten** – George Ella Lyon (2011).
+- **Django** – Bonnie Christensen (2010).
+- **Piano Starts Here: The Young Art Tatum** – Robert Andrew Parker (2009).
+- **Kami and the Yaks** – Andrea Stenn Stryer (2008).
+- **The Deaf Musicians** – Pete Seeger and Paul DuBois Jacobs (2007).
+- **Dad, Jackie and Me** – Myron Uhlberg (2006).
+- **My Pal Victor/Mi amigo, Victor** – Diane Gonzales Bertrand (2005).
+- **Looking Out For Sarah** – Glenna Lang (2004).
+
 
 ### Primeros lectores
 

@@ -55,9 +55,11 @@ This list prioritizes **Own Voices** (disabled authors writing about disability)
   - [Contemporary YA](#contemporary-ya)
   - [Fantasy & Sci-Fi YA](#fantasy--sci-fi-ya)
   - [YA Anthologies](#ya-anthologies)
+  - [Schneider Family Book Award winners: teens](#schneider-family-book-award-winners-teens)
 - [Middle Grade](#middle-grade)
 - [Children's Books](#childrens-books)
   - [Picture Books](#picture-books)
+  - [Schneider Family Book Award winners: young children](#schneider-family-book-award-winners-young-children)
   - [Early Readers](#early-readers)
   - [Graphic Novels](#graphic-novels)
 - [Poetry](#poetry)
@@ -373,6 +375,34 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **Unbroken: 13 Stories Starring Disabled Teens** – ed. Marieke Nijkamp. Short stories across genres, all by disabled authors, all featuring disabled teen protagonists. Fantasy, sci-fi, contemporary—from autistic girl entering high school to wheelchair-using fencer in Musketeer-era France. *Own voices.*
 
+### Schneider Family Book Award winners: teens
+
+The American Library Association gives the [Schneider Family Book Award](https://www.ala.org/awards/books-media/schneider-family-book-award) each year to books that portray the disability experience for young readers. These are the winners for teens, newest first. The award is for the book's portrayal of disability; it does not mean the author is disabled, so no *Own voices* label is implied here.
+
+- **Whale Eyes** – James Robinson (2026).
+- **Chronically Dolores** – Maya Van Wagenen (2025).
+- **Forever Is Now** – Mariama J. Lockington (2024).
+- **The Words We Keep** – Erin Stewart (2023).
+- **Words in My Hands** – Asphyxia (2022).
+- **This Is My Brain in Love** – I. W. Gregorio (2021).
+- **Cursed** – Karol Ruth Silverstein (2020).
+- **Anger Is a Gift** – Mark Oshiro (2019).
+- **You're Welcome, Universe** – Whitney Gardner (2018).
+- **When We Collided** – Emery Lord (2017).
+- **The Unlikely Hero of Room 13B** – Teresa Toten (2016).
+- **Girls Like Us** – Gail Giles (2015).
+- **Rose Under Fire** – Elizabeth Wein (2014).
+- **Somebody, Please Tell Me Who I Am** – Harry Mazer and Peter Lerangis (2013).
+- **The Running Dream** – Wendelin Van Draanen (2012).
+- **Five Flavors of Dumb** – Antony John (2011).
+- **Marcelo in the Real World** – Francisco X. Stork (2010).
+- **Jerk, California** – Jonathan Friesen (2009).
+- **Hurt Go Happy** – Ginny Rorby (2008).
+- **Small Steps** – Louis Sachar (2007).
+- **Under the Wolf, Under the Dog** – Adam Rapp (2006).
+- **My Thirteenth Winter: A Memoir** – Samantha Abeel (2005).
+- **Things Not Seen** – Andrew Clements (2004).
+
 ---
 
 ## Middle Grade
@@ -395,6 +425,36 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **A Time to Dance** – Padma Venkatraman (2014). A novel in verse about Veda, a classical Bharatanatyam dancer in India who relearns to dance with a prosthetic leg after an amputation. Treats disability as a full life, not a tragedy. ~ages 10–14. *Global South.*
 
+### Schneider Family Book Award winners: middle grade
+
+The American Library Association gives the [Schneider Family Book Award](https://www.ala.org/awards/books-media/schneider-family-book-award) each year to books that portray the disability experience for young readers. These are the winners for middle grade readers, newest first. The award is for the book's portrayal of disability; it does not mean the author is disabled, so no *Own voices* label is implied here.
+
+- **Where Only Storms Grow** – Alyssa Colman (2026).
+- **Popcorn** – Rob Harrell (2025).
+- **The Fire, the Water, and Maudie McGinn** – Sally J. Pla (2024).
+- **Wildoak** – C. C. Harrington (2023).
+- **A Bird Will Soar** – Alison Green Myers (2022).
+- **Show Me a Sign** – Ann Clare LeZotte (2021).
+- **Song for a Whale** – Lynne Kelly (2020).
+- **The Truth as Told by Mason Buttle** – Leslie Connor (2019).
+- **Macy McMillan and the Rainbow Goddess** – Shari Green (2018).
+- **As Brave As You** – Jason Reynolds (2017).
+- **Fish in a Tree** – Lynda Mullaly Hunt (2016).
+- **The War That Saved My Life** – Kimberly Brubaker Bradley (2016).
+- **Rain Reign** – Ann M. Martin (2015).
+- **Handbook for Dragon Slayers** – Merrie Haskell (2014).
+- **A Dog Called Homeless** – Sarah Lean (2013).
+- **Close to Famous** – Joan Bauer (2012).
+- **Wonderstruck** – Brian Selznick (2012).
+- **After Ever After** – Jordan Sonnenblick (2011).
+- **Anything But Typical** – Nora Raleigh Baskin (2010).
+- **Waiting for Normal** – Leslie Connor (2009).
+- **Reaching for Sun** – Tracie Vaughn Zimmer (2008).
+- **Rules** – Cynthia Lord (2007).
+- **Tending to Grace** – Kimberly Newton Fusco (2006).
+- **Becoming Naomi León** – Pam Muñoz Ryan (2005).
+- **A Mango Shaped Space** – Wendy Mass (2004).
+
 ---
 
 ## Children's Books
@@ -408,6 +468,33 @@ Start here. These are foundational texts for understanding disability rights, cu
 - **My Brother Charlie** – Holly Robinson Peete & Ryan Peete.
 
 - **Emmanuel's Dream** – Laurie Ann Thompson. Ghanaian cyclist born with one leg. *Global South.*
+### Schneider Family Book Award winners: young children
+
+The American Library Association gives the [Schneider Family Book Award](https://www.ala.org/awards/books-media/schneider-family-book-award) each year to books that portray the disability experience for young readers. These are the winners for young children, newest first. The award is for the book's portrayal of disability; it does not mean the author is disabled, so no *Own voices* label is implied here.
+
+- **Wanda Hears the Stars** (2026).
+- **A Little Like Magic** – Sarah Kurpiel (2025).
+- **Henry, Like Always** – Jenn Bailey (2024).
+- **Listen: How Evelyn Glennie, a Deaf Girl, Changed Percussion** – Shannon Stocker (2023).
+- **My City Speaks** – Darren Lebeuf (2022).
+- **I Talk Like a River** – Jordan Scott (2021).
+- **Just Ask! Be Different, Be Brave, Be You** – Sonia Sotomayor (2020).
+- **Rescue and Jessica: A Life-Changing Friendship** – Jessica Kensky and Patrick Downes (2019).
+- **Silent Days, Silent Dreams** – Allen Say (2018).
+- **Six Dots: A Story of Young Louis Braille** – Jen Bryant (2017).
+- **Emmanuel's Dream: The True Story of Emmanuel Ofosu Yeboah** – Laurie Ann Thompson (2016).
+- **A Boy and a Jaguar** – Alan Rabinowitz (2015).
+- **A Splash of Red: The Life and Art of Horace Pippin** – Jen Bryant (2014).
+- **Back to Front and Upside Down** – Claire Alexander (2013).
+- **The Pirate of Kindergarten** – George Ella Lyon (2011).
+- **Django** – Bonnie Christensen (2010).
+- **Piano Starts Here: The Young Art Tatum** – Robert Andrew Parker (2009).
+- **Kami and the Yaks** – Andrea Stenn Stryer (2008).
+- **The Deaf Musicians** – Pete Seeger and Paul DuBois Jacobs (2007).
+- **Dad, Jackie and Me** – Myron Uhlberg (2006).
+- **My Pal Victor/Mi amigo, Victor** – Diane Gonzales Bertrand (2005).
+- **Looking Out For Sarah** – Glenna Lang (2004).
+
 
 ### Early Readers
 
