@@ -27,6 +27,8 @@ This list prioritizes **Own Voices** (disabled authors writing about disability)
 - *Global South* — author or setting outside the Western/Anglophone mainstream
 - *Essential* — a strong place to start
 
+Notes on entries added from December 2026 are written from publisher and library catalog descriptions, not from reading each book. An entry with no *Own voices* label means only that we have not confirmed a public statement by the author; it is not a claim that the author is not disabled.
+
 ---
 
 ## Contents
@@ -153,6 +155,26 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **Ugly Laws: Disability in Public** – Susan Schweik. History of laws that criminalized disabled people's presence in public.
 
+- **The Willowbrook Wars** – David J. Rothman & Sheila M. Rothman (1984). The effort to close the Willowbrook State School on Staten Island and return its 5,400 residents to communities in New York, from a 1972 television exposé through three years in federal court.
+
+- **By Trust Betrayed: Patients, Physicians, and the License to Kill in the Third Reich** – Hugh Gregory Gallagher (1990). An account, based on captured Nazi documents, of the program in which physicians of the Third Reich killed their chronically ill and disabled patients. *CN: mass killing of disabled people.*
+
+- **Inventing the Feeble Mind: A History of Mental Retardation in the United States** – James W. Trent Jr. (1994). How, from the 1840s on, American physicians and reformers came to treat intellectual disability as a social problem, and confined hundreds of thousands of people in institutions and "special" schools. The title uses the language of the period it studies.
+
+- **War Against the Weak: Eugenics and America's Campaign to Create a Master Race** – Edwin Black (2003). A history of the American eugenics movement and the sterilization policies it produced.
+
+- **Unspeakable: The Story of Junius Wilson** – Susan Burch & Hannah Joyner (2007). The life of a deaf African American man born in the Jim Crow South who, though sane, was held in a North Carolina state hospital for nearly all of his life.
+
+- **Three Generations, No Imbeciles: Eugenics, the Supreme Court, and Buck v. Bell** – Paul A. Lombardo (2008). The facts behind *Buck v. Bell*, the 1920s Supreme Court case that upheld Virginia's compulsory sterilization law. Pairs with *Imbeciles* above.
+
+- **The Boys in the Bunkhouse: Servitude and Salvation in the Heartland** – Dan Barry (2016). Reporting on a group of workers with developmental disabilities in Iowa who were made to work for 25 years for almost no wages, and the advocates who helped free them.
+
+- **From Asylum to Prison: Deinstitutionalization and the Rise of Mass Incarceration after 1945** – Anne E. Parsons (2018). Argues that the asylum did not die with deinstitutionalization: many of its structures were turned into prisons, and prisons came to hold people who would once have been sent to an asylum.
+
+- **Asperger's Children: The Origins of Autism in Nazi Vienna** – Edith Sheffer (2018). A history of child psychiatrist Hans Asperger's work under Nazi psychiatry and his involvement with one of the Reich's killing centers for disabled children. *CN: killing of disabled children.*
+
+- **Decarcerating Disability: Deinstitutionalization and Prison Abolition** – Liat Ben-Moshe (2020). Connects the closure of disability institutions and psychiatric hospitals, the largest exit from locked facilities in the twentieth century, to today's debates over prison abolition.
+
 #### Global History
 
 - **Disability in the Global South** – Shaun Grech & Karen Soldatic (eds.). Critical perspectives on disability in majority world contexts. *Global South.*
@@ -221,6 +243,8 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **The Pretty One: On Life, Pop Culture, Disability, and Other Reasons to Fall in Love with Me** – Keah Brown (2019). Warm, funny essays on being Black and disabled, from the creator of the #DisabledAndCute hashtag. Explicitly rejects inspiration and pity narratives. *Own voices.*
 
+- **I Raise My Eyes to Say Yes** – Ruth Sienkiewicz-Mercer & Steven B. Kaplan (1989). The autobiography of a disability rights activist with cerebral palsy, written with Kaplan. *Own voices.*
+
 ### Chronic Illness
 
 - **Mean Baby** – Selma Blair (2022). Unflinchingly honest memoir about life with multiple sclerosis, addiction, and self-discovery. Blair calls her MS diagnosis a "surprising salvation" and "engag[es] with her MS starkly and movingly." *Own voices.*
@@ -249,6 +273,18 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **Touching the Rock** – John Hull. *Own voices.*
 
+- **Planet of the Blind** – Stephen Kuusisto (1998). A memoir by a writer legally blind since birth, who was raised to disavow his blindness and spent much of his life passing as sighted before taking up a white cane and then a guide dog. *Own voices.*
+
+- **Sight Unseen** – Georgina Kleege (1999). Legally blind since the age of eleven, Kleege describes what she can and cannot see, and examines how movies and literature have portrayed blind people. *Own voices.*
+
+- **Cockeyed: A Memoir** – Ryan Knighton (2006). A Canadian writer's memoir of blindness from retinitis pigmentosa. *Own voices.*
+
+- **There Plant Eyes: A Personal and Cultural History of Blindness** – M. Leona Godin (2021). A personal and cultural history of blindness, including how blind people have been shown in literature and art.
+
+- **Being Seen: One Deafblind Woman's Fight to End Ableism** – Elsa Sjunneson (2021). A Deafblind writer and media critic on ableism and on how disability is represented in the media. *Own voices.*
+
+- **The Country of the Blind: A Memoir at the End of Sight** – Andrew Leland (2023). Leland is midway through losing his sight to retinitis pigmentosa. He explores what blindness will mean, physically and beyond, before it arrives. *Own voices.*
+
 ### Neurodivergence
 
 - **Thinking in Pictures** – Temple Grandin. Classic autism memoir. *Own voices.*
@@ -273,11 +309,25 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **Madness: A Bipolar Life** – Marya Hornbacher. *Own voices.*
 
+- **On Our Own: Patient-Controlled Alternatives to the Mental Health System** – Judi Chamberlin (1978). A book about psychiatry and alternatives to it, written from a patient's point of view, out of the mental patients' liberation movement of the 1970s. *Own voices.*
+
+- **The Loony-Bin Trip** – Kate Millett (1990). Millett's account of being diagnosed as manic-depressive, deciding to stop medication, and being held in a psychiatric hospital in Ireland. *Own voices.* *CN: involuntary hospitalization.*
+
+- **Call Me Crazy: Stories from the Mad Movement** – Irit Shimrat (1997). Shimrat's journey from psychiatric patient to activist, interwoven with other voices from twenty years of the antipsychiatry movement in Canada. *Own voices.*
+
+- **The Center Cannot Hold: My Journey Through Madness** – Elyn R. Saks (2007). A law professor's memoir of living with schizophrenia, from first hearing voices as a young teenager through her adult life and career. *Own voices.* *CN: suicide attempts.*
+
 ### Intellectual & Developmental
 
 - **Count Us In: Growing Up with Down Syndrome** – Jason Kingsley & Mitchell Levitz. *Own voices.*
 
 - **Lost in a Desert World: The Autobiography of Roland Johnson** – Roland Johnson, as told to Karl Williams (1999). The life story of a self-advocate who spent 13 years institutionalized at Pennhurst, was released after the *Halderman v. Pennhurst* litigation, and became a founder of Self-Advocates Becoming Empowered (SABE). A cornerstone first-person text of the self-advocacy movement. *Own voices.* *CN: institutionalization, abuse.*
+
+- **We Can Speak for Ourselves: Self-Advocacy by Mentally Handicapped People** – Paul Williams & Bonnie Shoultz (1982). An early book on self-advocacy groups of people with intellectual disabilities. The title uses the language of its time.
+
+- **New Voices: Self-Advocacy by People with Disabilities** – Gunnar Dybwad & Hank Bersani Jr., eds. (1996). An edited collection on self-advocacy and political activity by people with intellectual disabilities.
+
+- **On the Margins of Citizenship: Intellectual Disability and Civil Rights in Twentieth-Century America** – Allison C. Carey (2009). A sociological history of the fight for civil rights for people with intellectual disabilities, and of how parents, self-advocates and professionals fought for different visions of those rights.
 
 ---
 

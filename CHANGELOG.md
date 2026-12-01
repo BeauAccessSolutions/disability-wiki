@@ -7,6 +7,12 @@ All notable changes to the Disability Wiki project are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **24 books added to the book list** (2026-12-01, `media/books.md` + es): 10 under
+  Institutionalization & Eugenics, 6 under Blind & Low Vision, 4 under Psychiatric
+  Disability, 3 under Intellectual & Developmental, 1 under Physical Disability. Notes are
+  written from publisher and library catalog descriptions, not from reading the books, and
+  the page now says so. *Own voices* is applied to 10 entries where the book itself or a
+  retained source shows the author writing about their own disability.
 - **Schneider Family Book Award winners on the book list** (2026-12-01, `media/books.md` +
   es): the 70 winners from 2004 to 2026, listed under Young Adult (23), Middle Grade (25)
   and Picture Books (22). Winner status was checked against the American Library
