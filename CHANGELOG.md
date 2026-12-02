@@ -7,6 +7,10 @@ All notable changes to the Disability Wiki project are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **6 held books added to the book list** (2026-12-01, `media/books.md` + es): *Elegy for
+  a Disease*, *Easy Beauty*, *We're Not Broken*, *Empire of Normality*, *We've Got This*,
+  *Deaf in Japan*. Notes are written from the publishers' own pages. Six shortlist titles
+  remain held for lack of a description.
 - **15 more books added to the book list** (2026-12-01, `media/books.md` + es): 5 under
   Neurodivergence, 5 under Anthologies & Essays, 2 under Guides & Practical, 2 under
   Disability Justice & Theory, 1 under Global History. Notes are written from publisher
