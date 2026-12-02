@@ -38,6 +38,9 @@ How military conflict and empire-building produced mass disability, imposed West
 ### [Eugenics and Institutionalization (1880–1945)](/history/eugenics)
 How eugenics became a dominant global system for controlling and erasing disabled people. Covers sterilization laws, the growth of institutions, immigration exclusions, Nazi Aktion T4, and disabled people's resistance.
 
+### [Disability and U.S. Immigration Law (1882–Today)](/history/immigration-exclusion)
+How U.S. immigration law named disabled people as people to keep out, from the 1882 act through the 1990 rewrite, how inspection worked at Ellis Island, and what the public charge test still means today.
+
 ### [Early Disability Movements (1800–1960)](/history/early-movements)
 How disabled people organized before modern disability rights. Covers Deaf schools and sign language communities, blind cooperatives, psychiatric survivor resistance, veterans' unions, labor organizing, and mutual aid in Black, Indigenous, and immigrant communities.
 

@@ -37,9 +37,9 @@ War, torture, trauma, and the physical journey itself can cause lasting impairme
 
 U.S. immigration law has excluded disabled people for well over a century:
 
-- The term **"public charge"** enters U.S. law in 1882; the **1891 Act explicitly added disabled people**. These exclusions were tied directly to the **eugenics movement**.
-- As late as the 1980s, U.S. law barred dozens of categories of immigrants, including people with intellectual disabilities and mental illness.
-- **This history is still live.** The operative rule is DHS's **2022 public-charge final rule** (effective December 2022), which does **not** treat disability — or use of Medicaid home- and community-based services — as a negative factor. But on **November 17, 2025**, DHS issued a **proposed rule** to rescind it and count a disability or chronic health condition (diabetes, heart disease, cancer, depression, PTSD, and others) as a negative — a *heavily weighted* negative for anyone without private insurance to cover the costs. *That 2025 proposal was not yet final as of this writing, so the protective 2022 rule still governs; but because this area is volatile and changes with each administration, check a current source (e.g., the National Immigration Law Center) for the rule in force before relying on anything here.*
+- The **first general federal immigration law, in 1882**, already barred any "lunatic, idiot, or any person unable to take care of himself or herself without becoming a public charge." The **1891 Act** changed the test to people "likely to become a public charge," and later laws added epilepsy, intellectual disability, and any "mental or physical defect" that might affect earning a living. These exclusions were tied to the **eugenics movement**.
+- Until the **Immigration Act of 1990**, U.S. law barred immigrants by disability category, including people with intellectual disabilities and mental illness. The full history, quoted from the statutes, is on [Disability and U.S. Immigration Law](/history/immigration-exclusion).
+- **This history is still live.** A DHS rule that took effect on **September 18, 2026** rescinded the 2022 public charge regulations. For applications filed on or after that date, officers may consider any means-tested public benefit received on or after it, and disability is weighed as part of a person's health. Current USCIS guidance still says disability alone is not a sufficient reason to deny someone, but that protection is no longer in a regulation. Twenty-two states and D.C. have sued to block the rule. *This area changes with each administration; check a current source (e.g., the National Immigration Law Center or the Immigrant Legal Resource Center) for the rule in force before relying on anything here.* (Updated December 2, 2026.)
 
 ---
 
@@ -66,6 +66,7 @@ U.S. immigration law has excluded disabled people for well over a century:
 
 - [Race and Disability](/intersectionality/race-and-disability) · [Indigenous Disability Perspectives](/intersectionality/indigenous-disability-perspectives)
 - [Disability and Homelessness](/intersectionality/disability-and-homelessness) · [Poverty and Class](/intersectionality/poverty-and-class)
+- [Disability and U.S. Immigration Law (1882–Today)](/history/immigration-exclusion)
 - [International Disability Rights](/rights/international-rights) · [Global Overview](/rights/global-overview)
 
 ---
