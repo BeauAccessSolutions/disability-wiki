@@ -7,6 +7,13 @@ All notable changes to the Disability Wiki project are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **New page: Laws Against Disabled People in the U.S.** (2026-12-02,
+  `history/discriminatory-laws.md` + es). Ugly laws (San Francisco 1867 and Chicago 1881
+  ordinances from the municipal codes; Schweik 2009), voting exclusions (Maine, Massachusetts,
+  Ohio and Kentucky constitutions; *Doe v. Rowe*; NVRA; DOJ 2024 guidance; 2007–2026 changes),
+  sterilization (*Buck v. Bell*), marriage, school exclusion (Pub. L. 94-142 findings),
+  institutionalization (*Olmstead*), subminimum wages (FLSA 1938; 14(c) withdrawal 2025), and
+  the ADA findings. Framed by *Cleburne* (Marshall) and *Tennessee v. Lane* (Souter).
 - **New page: Disability and U.S. Immigration Law (1882–Today)** (2026-12-02,
   `history/immigration-exclusion.md` + es). Exclusion laws 1882–1990 quoted from the
   Statutes at Large (GovInfo scans), Ellis Island line inspection from NPS and the 1918

@@ -41,6 +41,9 @@ How eugenics became a dominant global system for controlling and erasing disable
 ### [Disability and U.S. Immigration Law (1882–Today)](/history/immigration-exclusion)
 How U.S. immigration law named disabled people as people to keep out, from the 1882 act through the 1990 rewrite, how inspection worked at Ellis Island, and what the public charge test still means today.
 
+### [Laws Against Disabled People in the U.S.](/history/discriminatory-laws)
+A breakdown of the laws that kept disabled people off the street, out of the voting booth, out of school, out of marriage, and inside institutions, quoted from the laws and court opinions, with what is still on the books.
+
 ### [Early Disability Movements (1800–1960)](/history/early-movements)
 How disabled people organized before modern disability rights. Covers Deaf schools and sign language communities, blind cooperatives, psychiatric survivor resistance, veterans' unions, labor organizing, and mutual aid in Black, Indigenous, and immigrant communities.
 
