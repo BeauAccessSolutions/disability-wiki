@@ -291,6 +291,30 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **I Raise My Eyes to Say Yes** – Ruth Sienkiewicz-Mercer y Steven B. Kaplan (1989). La autobiografía de una activista por los derechos de las personas con discapacidad que tenía parálisis cerebral, escrita junto con Kaplan. *Voz propia.*
 
+- **Missing Pieces: A Chronicle of Living with a Disability** – Irving Kenneth Zola (1982). Un sociólogo que usa aparatos ortopédicos y bastón pasa una semana en Het Dorp, una aldea de los Países Bajos construida para personas con discapacidades físicas severas, y escribe sobre lo que durante mucho tiempo había negado en su propia vida. *Voz propia.*
+
+- **The Body Silent** – Robert F. Murphy (1987). Un antropólogo de la Universidad de Columbia trata su propio tumor en la médula espinal y su parálisis progresiva como "una especie de largo viaje de campo antropológico" al mundo social de la discapacidad. *Voz propia.*
+
+- **Autobiography of a Face** – Lucy Grealy (1994). Unas memorias sobre crecer después de que una cirugía en la infancia desfigurara la mandíbula de la autora, a lo largo de más de treinta procedimientos reconstructivos, y sobre el valor que se le da a la belleza y al rostro de una mujer. *Voz propia.*
+
+- **Moving Violations: War Zones, Wheelchairs, and Declarations of Independence** – John Hockenberry (1995). Las memorias de un periodista que informa desde Medio Oriente y otros lugares como usuario de silla de ruedas. *Voz propia.*
+
+- **Waist-High in the World: A Life among the Nondisabled** – Nancy Mairs (1996). Una mezcla de memorias y defensa de derechos sobre la discapacidad y su efecto en la vida, el trabajo y el espíritu, escrita por una ensayista con esclerosis múltiple. *Voz propia.*
+
+- **How I Became a Human Being: A Disabled Man's Quest for Independence** – Mark O'Brien con Gillian Kendall (2003). El autor contrajo polio en 1955, a los seis años, y vivió gran parte de su vida en un pulmón de acero. Escribe sobre su infancia, sus años en hospitales e instituciones y su vida adulta como estudiante y escritor independiente. *Voz propia.*
+
+- **Too Late to Die Young: Nearly True Tales from a Life** – Harriet McBryde Johnson (2005). Una defensora de los derechos de las personas con discapacidad, con una enfermedad neuromuscular congénita, cuenta historias de su vida y desarma el mito de la vida trágica de las personas con discapacidad. *Voz propia.*
+
+- **Say Hello** – Carly Findlay (2019). Unas memorias sobre vivir con una diferencia muy visible en la apariencia a causa de una afección rara de la piel. *Voz propia.*
+
+- **Disfigured: On Fairy Tales, Disability, and Making Space** – Amanda Leduc (2020). Examina los cuentos de hadas, de los hermanos Grimm a Disney, cómo moldean lo que esperamos de los personajes con discapacidad, y cómo la lucha por los derechos de las personas con discapacidad se conecta con nuevos tipos de historias.
+
+- **Year of the Tiger: An Activist's Life** – Alice Wong (2022). Unas memorias en forma de álbum, con ensayos, conversaciones, fotos y arte, de la fundadora del Disability Visibility Project, sobre su vida como activista y organizadora asiático-estadounidense con discapacidad. *Voz propia.*
+
+- **Sipping Dom Pérignon Through a Straw: Reimagining Success as a Disabled Achiever** – Eddie Ndopu (2023). Las memorias de un activista humanitario nacido con atrofia muscular espinal, centradas en su paso por la Universidad de Oxford con una beca completa y en la exclusión que encontró allí. *Voz propia.*
+
+- **Unfit Parent: A Disabled Mother Challenges an Inaccessible World** – Jessica Slice (2025). Sobre la crianza por parte de madres y padres con discapacidad, sus alegrías y el estigma y la discriminación que la rodean; combina la experiencia de la autora con entrevistas e investigación. *Voz propia.*
+
 ### Enfermedad crónica
 
 - **Mean Baby** – Selma Blair (2022). Memoria honesta y sin tapujos sobre la vida con esclerosis múltiple, la adicción y el autodescubrimiento. Blair llama a su diagnóstico de EM una "salvación sorprendente" y "aborda su EM de forma cruda y conmovedora". *Voz propia.*
@@ -298,6 +322,22 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 - **Brain on Fire: My Month of Madness** – Susannah Cahalan. Encefalitis autoinmune inicialmente mal diagnosticada como enfermedad psiquiátrica. *Voz propia.*
 
 - **The Invisible Kingdom: Reimagining Chronic Illness** – Meghan O'Rourke. *Voz propia.*
+
+- **The Cancer Journals** – Audre Lorde (1980). El relato de Lorde sobre el cáncer de mama y la mastectomía, en el que cuestiona la presión sobre las mujeres para ocultar la pérdida física detrás de una prótesis. *Voz propia.*
+
+- **The Wounded Storyteller: Body, Illness, and Ethics** – Arthur W. Frank (1995). Sostiene que las personas enfermas son más que pacientes: son narradoras que dan sentido al sufrimiento al contarlo. Se apoya en relatos publicados sobre la enfermedad y en las historias de personas con cáncer, síndrome de fatiga crónica y discapacidades.
+
+- **The Sound of a Wild Snail Eating** – Elisabeth Tova Bailey (2010). El relato de la autora sobre la observación atenta de un caracol común de bosque.
+
+- **Pain Woman Takes Your Keys, and Other Essays from a Nervous System** – Sonya Huber (2017). Ensayos literarios y experimentales sobre vivir con dolor crónico. *Voz propia.*
+
+- **The Undying: Pain, Vulnerability, Mortality, Medicine, Art, Time, Dreams, Data, Exhaustion, Cancer, and Care** – Anne Boyer (2019). Un relato sobre el diagnóstico de la autora de cáncer de mama triple negativo agresivo, y sobre la mortalidad y la política de género de la enfermedad. *Voz propia.*
+
+- **The Lady's Handbook for Her Mysterious Illness: A Memoir** – Sarah Ramey (2020). Unas memorias sobre una década con una enfermedad que los médicos no pudieron diagnosticar ni tratar y que, según insinuaban, estaba solo en su cabeza. *Voz propia.*
+
+- **What Doesn't Kill You: A Life with Chronic Illness; Lessons from a Body in Revolt** – Tessa Miller (2021). El relato de una periodista sobre años de procedimientos y diagnósticos erróneos antes de un diagnóstico de enfermedad de Crohn, combinado con reportajes sobre cómo se vive en Estados Unidos con diagnósticos de largo plazo. *Voz propia.*
+
+- **Unwell Women: Misdiagnosis and Myth in a Man-Made World** – Elinor Cleghorn (2021). Una historia de cómo la medicina les ha fallado a las mujeres, desde la antigua Grecia hasta las enfermedades autoinmunes, escrita tras la larga espera de la propia autora por un diagnóstico autoinmune. *Voz propia.*
 
 ### Personas Sordas y con dificultades auditivas
 
@@ -310,6 +350,14 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 - **Train Go Sorry: Inside a Deaf World** – Leah Hager Cohen. *Voz propia.*
 
 - **Touch the Future: A Manifesto in Essays** – John Lee Clark (2023). Nacido sordo en una familia que signa en ASL y ciego en la adolescencia, Clark escribe desde el movimiento Protactile —una lengua basada en el tacto creada por y para personas sordociegas—. Sostiene que es el mundo vidente-oyente el que está empobrecido. *Voz propia.*
+
+- **Everyone Here Spoke Sign Language: Hereditary Deafness on Martha's Vineyard** – Nora Ellen Groce (1985). Un estudio, no unas memorias: por qué la sordera hereditaria era tan común en Martha's Vineyard y el lugar que las personas sordas ocupaban en la vida de sus pueblos.
+
+- **Deaf in America: Voices from a Culture** – Carol Padden y Tom Humphries (1988). Dos autores Sordos argumentan a favor de una cultura Sorda, unida y expresada por medio de la Lengua de Señas Americana (ASL). *Voz propia.*
+
+- **Mean Little Deaf Queer: A Memoir** – Terry Galloway (2009). Las memorias de una artista escénica sobre quedar sorda en la infancia, sobre su identidad queer y sobre el uso del teatro para desafiar sus circunstancias. *Voz propia.*
+
+- **Hearing Happiness: Deafness Cures in History** – Jaipreet Virdi (2020). Una historia de las curas, los tratamientos y las tecnologías para la sordera en Estados Unidos, entretejida con la historia de la propia autora, que quedó sorda a los cuatro años tras una meningitis. *Voz propia.*
 
 ### Personas ciegas y con baja visión
 
