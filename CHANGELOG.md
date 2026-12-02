@@ -14,6 +14,10 @@ All notable changes to the Disability Wiki project are documented in this file.
   rule (91 FR 45324, effective Sept. 18, 2026), USCIS Policy Manual (current as of
   Nov. 20, 2026) and the S.D.N.Y. complaint. Linked from both history indexes and the
   eugenics and immigration pages.
+  Revised after two independent reviews (fact-check; legal-risk, reader and historian):
+  shipping fines dated from 1903, 1924 quota detail, Section 504 basis for the disability
+  protection, health ground and exemptions added, benefits and scam warnings, a section on
+  how people navigated the laws, and a list of topics not yet covered.
 
 ### Fixed
 - **`intersectionality/immigration-and-refugees.md` public charge section** (2026-12-02):
