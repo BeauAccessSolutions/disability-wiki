@@ -134,6 +134,7 @@ Esta página todavía no cubre la exclusión por VIH; la exclusión de personas 
 ## Páginas relacionadas
 
 - [Eugenesia e institucionalización (1880–1945)](/es/history/eugenics)
+- [Leyes contra las personas con discapacidad en Estados Unidos](/es/history/discriminatory-laws)
 - [Inmigración y personas refugiadas](/es/intersectionality/immigration-and-refugees)
 - [La industrialización y el nacimiento del capacitismo](/es/history/industrialization)
 - [Raza y discapacidad](/es/intersectionality/race-and-disability)

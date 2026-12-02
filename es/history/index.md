@@ -41,6 +41,9 @@ Cómo la eugenesia se convirtió en un sistema global dominante para controlar y
 ### [La discapacidad y la ley de inmigración de Estados Unidos (1882 a hoy)](/es/history/immigration-exclusion)
 Cómo la ley de inmigración de Estados Unidos nombró a las personas con discapacidad como personas a las que había que impedir la entrada, desde la ley de 1882 hasta la reforma de 1990, cómo funcionaba la inspección en Ellis Island y qué significa hoy la prueba de carga pública.
 
+### [Leyes contra las personas con discapacidad en Estados Unidos](/es/history/discriminatory-laws)
+Un desglose de las leyes que mantuvieron a las personas con discapacidad fuera de la calle, de las urnas, de la escuela y del matrimonio, y dentro de instituciones, citadas de las leyes y sentencias, con lo que sigue vigente.
+
 ### [Primeros movimientos de la discapacidad (1800–1960)](/es/history/early-movements)
 Cómo las personas con discapacidad se organizaron antes de los derechos modernos. Abarca las escuelas para personas sordas y las comunidades de lengua de señas, las cooperativas de personas ciegas, la resistencia de las personas sobrevivientes de la psiquiatría, los sindicatos de personas veteranas, la organización laboral y el apoyo mutuo en comunidades negras, indígenas e inmigrantes.
 
