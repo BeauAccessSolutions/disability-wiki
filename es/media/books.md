@@ -207,6 +207,8 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **Disability and the Politics of Education: An International Reader** – Susan Gabel y Scot Danforth. *Sur Global.*
 
+- **Disability Studies in India: Global Discourses, Local Realities** – Renu Addlakha, ed. (2013). Una colección de trabajos recientes en estudios de la discapacidad de toda la India, con ensayos que abordan la discapacidad desde varias disciplinas y contextos sociales. *Sur Global.*
+
 ---
 
 ### Justicia para las personas con discapacidad y teoría
@@ -243,6 +245,10 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **How to Tell When We Will Die: On Pain, Disability, and Doom** – Johanna Hedva (2024). Ensayos sobre el cuidado, la enfermedad y la muerte que parten del ensayo "Sick Woman Theory", en el que Hedva trata la enfermedad como una experiencia social además de biológica. *Voz propia.*
 
+- **The Disabled God: Toward a Liberatory Theology of Disability** – Nancy L. Eiesland (1994). Propone una teología liberadora de la discapacidad que une lo intelectual con lo personal, lo político y lo espiritual.
+
+- **Loving Our Own Bones: Disability Wisdom and the Spiritual Subversiveness of Knowing Ourselves Whole** – Julia Watts Belser (2023). Una rabina, académica y usuaria de silla de ruedas relee la discapacidad en la Biblia, del tartamudeo de Moisés a la cojera de Jacob, frente a las versiones que la tratan como metáfora o como algo que superar. *Voz propia.*
+
 ---
 
 ### Guías y práctico
@@ -252,6 +258,10 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 - **Disability Etiquette: Tips on Interacting with People with Disabilities** – United Spinal Association. Guía práctica gratuita.
 
 - **A Quick & Easy Guide to Sex & Disability** – A. Andrews. Guía ilustrada. *Voz propia.*
+
+- **The Ultimate Guide to Sex and Disability** – Miriam Kaufman, Cory Silverberg y Fran Odette (2003). Una guía sobre sexo para personas de todas las edades e identidades sexuales, que abarca discapacidades desde la fatiga crónica y el dolor de espalda hasta la lesión medular, la esclerosis múltiple y la parálisis cerebral.
+
+- **The Anti-Ableist Manifesto: Smashing Stereotypes, Forging Change, and Building a Disability-Inclusive World** – Tiffany Yu (2024). Una guía para desmontar los prejuicios sobre la discapacidad y construir un mundo inclusivo y accesible, escrita por la fundadora de Diversability, que tiene una lesión permanente en un brazo y vive con trastorno de estrés postraumático. *Voz propia.*
 
 ---
 
@@ -268,6 +278,16 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 - **The Ragged Edge: The Disability Experience from the Pages of the First Fifteen Years of The Disability Rag** – Barrett Shaw, ed. (1994). Una antología de textos de los primeros quince años de *The Disability Rag*, con piezas de Mary Johnson, Laura Hershey, Billy Golfus y otras personas.
 
 - **Disability Intimacy: Essays on Love, Care, and Desire** – Alice Wong, ed. (2024). La continuación de *Disability Visibility*: textos en primera persona sobre la intimidad en sus muchas formas, entre ellas el cuidado, la comunidad, el acceso, la amistad y el sexo. *Voz propia.*
+
+- **With the Power of Each Breath: A Disabled Women's Anthology** – Susan E. Browne, Debra Connors y Nanci Stern, eds. (1985). Una antología de textos de mujeres con discapacidad en Estados Unidos. *Voz propia.*
+
+- **Staring Back: The Disability Experience from the Inside Out** – Kenny Fries, ed. (1997). No ficción, poesía, ficción y teatro de escritoras y escritores con discapacidad, entre ellos Nancy Mairs, Marilyn Hacker, John Hockenberry, Adrienne Rich y Mark O'Brien. *Voz propia.*
+
+- **QDA: A Queer Disability Anthology** – Raymond Luczak, ed. (2015). Ficción, poesía, no ficción e historietas de 48 escritoras y escritores de todo el mundo sobre la vida queer y con discapacidad.
+
+- **All the Weight of Our Dreams: On Living Racialized Autism** – Lydia X. Z. Brown, E. Ashkenazy y Morénike Giwa Onaiwu, eds. (2017). Una antología de textos de más de cien personas autistas de color. *Voz propia.*
+
+- **Growing Up Disabled in Australia** – Carly Findlay, ed. (2021). Más de cuarenta escritoras y escritores con una discapacidad o enfermedad crónica cuentan sus propias historias de crecer en Australia. *Voz propia.*
 
 ---
 
@@ -392,6 +412,16 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 - **Driven to Distraction** / **ADHD 2.0** – Edward Hallowell y John Ratey. *Voz propia.*
 
 - **The Secret Life of a Black Aspie: A Memoir** – Anand Prahlad (2017). Unas memorias líricas sobre crecer negro y autista en el sur de Estados Unidos, de un escritor diagnosticado a los 57 años. Un raro relato de voz propia en la intersección de la raza y el autismo. *Voz propia.*
+
+- **How Can I Talk If My Lips Don't Move? Inside My Autistic Mind** – Tito Rajarshi Mukhopadhyay (2008). Un escritor autista, a quien su madre enseñó a leer y escribir, describe cómo funciona su mente y cómo ve el mundo exterior y a las personas que lo habitan. *Voz propia.*
+
+- **NeuroTribes: The Legacy of Autism and the Future of Neurodiversity** – Steve Silberman (2015). La historia del autismo escrita por un periodista, desde las primeras investigaciones hasta las experiencias de las personas autistas y sus familias a lo largo de las décadas, con una explicación de por qué han aumentado los diagnósticos.
+
+- **Autistic Community and the Neurodiversity Movement: Stories from the Frontline** – Steven K. Kapp, ed. (2020). Una historia de la rama de derechos de las personas autistas dentro del movimiento de la neurodiversidad desde 1992, contada por sus líderes con sus propias palabras: 19 capítulos de 21 autores. Publicado en acceso abierto. *Voz propia.*
+
+- **Neuroqueer Heresies: Notes on the Neurodiversity Paradigm, Autistic Empowerment, and Postnormal Possibilities** – Nick Walker (2021). Los escritos breves reunidos de Walker sobre neurodiversidad, autismo y teoría neuroqueer.
+
+- **Unmasking Autism: Discovering the New Faces of Neurodiversity** – Devon Price (2022). Sobre el autismo enmascarado, en el que las personas autistas ocultan sus rasgos para encajar a costa de su salud mental. Combina la experiencia del propio autor con el enmascaramiento con historia, investigación y perfiles personales. *Voz propia.*
 
 ### Discapacidad psiquiátrica
 

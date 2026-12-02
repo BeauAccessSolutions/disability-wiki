@@ -7,6 +7,14 @@ All notable changes to the Disability Wiki project are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **15 more books added to the book list** (2026-12-01, `media/books.md` + es): 5 under
+  Neurodivergence, 5 under Anthologies & Essays, 2 under Guides & Practical, 2 under
+  Disability Justice & Theory, 1 under Global History. Notes are written from publisher
+  and library catalog descriptions, not from reading the books. *Own voices* is applied to
+  9 entries where the retained description states it. Five candidates were held for lack
+  of a description: *We're Not Broken*, *Empire of Normality*, *We've Got This*, *The Last
+  Civil Rights Movement*, *Deaf in Japan*. This completes the 98-candidate shortlist
+  except for 12 held titles.
 - **24 memoir and illness books added to the book list** (2026-12-01, `media/books.md` + es):
   12 under Physical Disability, 8 under Chronic Illness, 4 under Deaf & Hard of Hearing.
   Notes are written from publisher and library catalog descriptions, not from reading the
