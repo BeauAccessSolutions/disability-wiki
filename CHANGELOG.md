@@ -7,6 +7,22 @@ All notable changes to the Disability Wiki project are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **New page: Disability and U.S. Immigration Law (1882–Today)** (2026-12-02,
+  `history/immigration-exclusion.md` + es). Exclusion laws 1882–1990 quoted from the
+  Statutes at Large (GovInfo scans), Ellis Island line inspection from NPS and the 1918
+  Public Health Service manual, and current public charge law from the July 2026 DHS final
+  rule (91 FR 45324, effective Sept. 18, 2026), USCIS Policy Manual (current as of
+  Nov. 20, 2026) and the S.D.N.Y. complaint. Linked from both history indexes and the
+  eugenics and immigration pages.
+  Revised after two independent reviews (fact-check; legal-risk, reader and historian):
+  shipping fines dated from 1903, 1924 quota detail, Section 504 basis for the disability
+  protection, health ground and exemptions added, benefits and scam warnings, a section on
+  how people navigated the laws, and a list of topics not yet covered.
+
+### Fixed
+- **`intersectionality/immigration-and-refugees.md` public charge section** (2026-12-02):
+  said the 1891 Act first added disabled people (the 1882 Act already barred "lunatic" and
+  "idiot") and that the 2022 rule still governed; it was rescinded effective Sept. 18, 2026.
 - **6 held books added to the book list** (2026-12-01, `media/books.md` + es): *Elegy for
   a Disease*, *Easy Beauty*, *We're Not Broken*, *Empire of Normality*, *We've Got This*,
   *Deaf in Japan*. Notes are written from the publishers' own pages. Six shortlist titles

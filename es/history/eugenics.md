@@ -200,6 +200,7 @@ Esta época no es "pasado". Sus estructuras siguen moldeando las vidas de las pe
 - [Hogares grupales e instituciones](/es/housing/group-homes-and-institutions)
 - [Raza y discapacidad](/es/intersectionality/race-and-disability)
 - [Inmigración y refugiados](/es/intersectionality/immigration-and-refugees)
+- [La discapacidad y la ley de inmigración de Estados Unidos (1882 a hoy)](/es/history/immigration-exclusion)
 
 ---
 
