@@ -207,6 +207,8 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **Disability and the Politics of Education: An International Reader** – Susan Gabel & Scot Danforth. *Global South.*
 
+- **Disability Studies in India: Global Discourses, Local Realities** – Renu Addlakha, ed. (2013). A collection of recent work in disability studies from across India, with essays that approach disability from several disciplines and social settings. *Global South.*
+
 ---
 
 ### Disability Justice & Theory
@@ -243,6 +245,10 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **How to Tell When We Will Die: On Pain, Disability, and Doom** – Johanna Hedva (2024). Essays on care, illness and death that build on the author's essay "Sick Woman Theory," which treats illness as a social experience as well as a biological one. *Own voices.*
 
+- **The Disabled God: Toward a Liberatory Theology of Disability** – Nancy L. Eiesland (1994). Sets out a liberatory theology of disability that joins the intellectual with the personal, political and spiritual.
+
+- **Loving Our Own Bones: Disability Wisdom and the Spiritual Subversiveness of Knowing Ourselves Whole** – Julia Watts Belser (2023). A rabbi, scholar and wheelchair user rereads disability in the Bible, from Moses's stutter to Jacob's limp, against tellings that treat it as a metaphor or something to overcome. *Own voices.*
+
 ---
 
 ### Guides & Practical
@@ -252,6 +258,10 @@ Start here. These are foundational texts for understanding disability rights, cu
 - **Disability Etiquette: Tips on Interacting with People with Disabilities** – United Spinal Association. Free practical guide.
 
 - **A Quick & Easy Guide to Sex & Disability** – A. Andrews. Illustrated guide. *Own voices.*
+
+- **The Ultimate Guide to Sex and Disability** – Miriam Kaufman, Cory Silverberg & Fran Odette (2003). A sex guide for people of all ages and sexual identities, covering disabilities from chronic fatigue and back pain to spinal cord injury, multiple sclerosis and cerebral palsy.
+
+- **The Anti-Ableist Manifesto: Smashing Stereotypes, Forging Change, and Building a Disability-Inclusive World** – Tiffany Yu (2024). A guide to unpacking biases about disability and building an inclusive, accessible world, by the founder of Diversability, who has a permanent arm injury and lives with PTSD. *Own voices.*
 
 ---
 
@@ -268,6 +278,16 @@ Start here. These are foundational texts for understanding disability rights, cu
 - **The Ragged Edge: The Disability Experience from the Pages of the First Fifteen Years of The Disability Rag** – Barrett Shaw, ed. (1994). An anthology of writing from the first fifteen years of *The Disability Rag*, with pieces by Mary Johnson, Laura Hershey, Billy Golfus and others.
 
 - **Disability Intimacy: Essays on Love, Care, and Desire** – Alice Wong, ed. (2024). The follow-up to *Disability Visibility*: first-person writing on intimacy in its many forms, including caregiving, community, access, friendship and sex. *Own voices.*
+
+- **With the Power of Each Breath: A Disabled Women's Anthology** – Susan E. Browne, Debra Connors & Nanci Stern, eds. (1985). An anthology of writing by disabled women in the United States. *Own voices.*
+
+- **Staring Back: The Disability Experience from the Inside Out** – Kenny Fries, ed. (1997). Nonfiction, poetry, fiction and drama by writers with disabilities, including Nancy Mairs, Marilyn Hacker, John Hockenberry, Adrienne Rich and Mark O'Brien. *Own voices.*
+
+- **QDA: A Queer Disability Anthology** – Raymond Luczak, ed. (2015). Fiction, poetry, nonfiction and comics by 48 writers from around the world on queer and disabled life.
+
+- **All the Weight of Our Dreams: On Living Racialized Autism** – Lydia X. Z. Brown, E. Ashkenazy & Morénike Giwa Onaiwu, eds. (2017). An anthology of writing by more than a hundred autistic people of color. *Own voices.*
+
+- **Growing Up Disabled in Australia** – Carly Findlay, ed. (2021). More than forty writers with a disability or chronic illness tell their own stories of growing up in Australia. *Own voices.*
 
 ---
 
@@ -392,6 +412,16 @@ Start here. These are foundational texts for understanding disability rights, cu
 - **Driven to Distraction** / **ADHD 2.0** – Edward Hallowell & John Ratey. *Own voices.*
 
 - **The Secret Life of a Black Aspie: A Memoir** – Anand Prahlad (2017). A lyrical memoir of growing up Black and autistic in the American South, by a writer diagnosed at 57. A rare own-voices account at the intersection of race and autism. *Own voices.*
+
+- **How Can I Talk If My Lips Don't Move? Inside My Autistic Mind** – Tito Rajarshi Mukhopadhyay (2008). An autistic writer, taught to read and write by his mother, describes how his mind works and how he sees the outside world and the people in it. *Own voices.*
+
+- **NeuroTribes: The Legacy of Autism and the Future of Neurodiversity** – Steve Silberman (2015). A reporter's history of autism, from the earliest research through the experiences of autistic people and their families over the decades, and an account of why diagnoses have risen.
+
+- **Autistic Community and the Neurodiversity Movement: Stories from the Frontline** – Steven K. Kapp, ed. (2020). A history of the autism rights branch of the neurodiversity movement since 1992, told by its leaders in their own words: 19 chapters by 21 authors. Published open access. *Own voices.*
+
+- **Neuroqueer Heresies: Notes on the Neurodiversity Paradigm, Autistic Empowerment, and Postnormal Possibilities** – Nick Walker (2021). Walker's collected shorter writings on neurodiversity, autism and neuroqueer theory.
+
+- **Unmasking Autism: Discovering the New Faces of Neurodiversity** – Devon Price (2022). On masked autism, in which autistic people hide their traits to fit in at a cost to their mental health. Blends the author's own experience of masking with history, research and personal profiles. *Own voices.*
 
 ### Psychiatric Disability
 
