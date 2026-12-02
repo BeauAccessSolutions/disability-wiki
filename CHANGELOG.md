@@ -7,6 +7,12 @@ All notable changes to the Disability Wiki project are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **24 memoir and illness books added to the book list** (2026-12-01, `media/books.md` + es):
+  12 under Physical Disability, 8 under Chronic Illness, 4 under Deaf & Hard of Hearing.
+  Notes are written from publisher and library catalog descriptions, not from reading the
+  books. *Own voices* is applied to 20 entries where the retained description states the
+  author's disability or illness. Three candidates were held for lack of a description:
+  *Elegy for a Disease*, *Easy Beauty*, *The Mask of Benevolence*.
 - **23 more books added to the book list** (2026-12-01, `media/books.md` + es): 10 under
   Specific Movements & Events, 3 under Institutionalization & Eugenics, 8 under Disability
   Justice & Theory, 2 under Anthologies & Essays. Notes are written from publisher and

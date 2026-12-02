@@ -291,6 +291,30 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **I Raise My Eyes to Say Yes** – Ruth Sienkiewicz-Mercer & Steven B. Kaplan (1989). The autobiography of a disability rights activist with cerebral palsy, written with Kaplan. *Own voices.*
 
+- **Missing Pieces: A Chronicle of Living with a Disability** – Irving Kenneth Zola (1982). A sociologist who uses braces and a cane spends a week at Het Dorp, a village in the Netherlands built for people with severe physical disabilities, and writes about what he had long denied in his own life. *Own voices.*
+
+- **The Body Silent** – Robert F. Murphy (1987). A Columbia University anthropologist treats his own spinal cord tumor and growing paralysis as "a kind of extended anthropological field trip" into the social world of disability. *Own voices.*
+
+- **Autobiography of a Face** – Lucy Grealy (1994). A memoir of growing up after childhood surgery left the author's jaw disfigured, through more than thirty reconstructive procedures, and of the premium placed on beauty and on a woman's face. *Own voices.*
+
+- **Moving Violations: War Zones, Wheelchairs, and Declarations of Independence** – John Hockenberry (1995). A journalist's memoir of reporting from the Middle East and elsewhere as a wheelchair user. *Own voices.*
+
+- **Waist-High in the World: A Life among the Nondisabled** – Nancy Mairs (1996). A blend of memoir and advocacy on disability and its effect on life, work and spirit, by an essayist with multiple sclerosis. *Own voices.*
+
+- **How I Became a Human Being: A Disabled Man's Quest for Independence** – Mark O'Brien with Gillian Kendall (2003). The author contracted polio in 1955, at age six, and lived much of his life in an iron lung. He writes about his childhood, his years in hospitals and institutions, and his adult life as an independent student and writer. *Own voices.*
+
+- **Too Late to Die Young: Nearly True Tales from a Life** – Harriet McBryde Johnson (2005). A disability rights advocate with a congenital neuromuscular disease tells stories from her life and takes apart the myth of the tragic disabled life. *Own voices.*
+
+- **Say Hello** – Carly Findlay (2019). A memoir about living with a highly visible difference in appearance caused by a rare skin condition. *Own voices.*
+
+- **Disfigured: On Fairy Tales, Disability, and Making Space** – Amanda Leduc (2020). Looks at fairy tales from the Brothers Grimm to Disney, how they shape what we expect of disabled characters, and how the push for disability rights connects to new kinds of stories.
+
+- **Year of the Tiger: An Activist's Life** – Alice Wong (2022). A scrapbook-style memoir in essays, conversations, photos and art by the founder of the Disability Visibility Project, about her life as an Asian American disabled activist and organizer. *Own voices.*
+
+- **Sipping Dom Pérignon Through a Straw: Reimagining Success as a Disabled Achiever** – Eddie Ndopu (2023). A memoir by a humanitarian born with spinal muscular atrophy, centered on his time at Oxford University on a full scholarship and the exclusion he met there. *Own voices.*
+
+- **Unfit Parent: A Disabled Mother Challenges an Inaccessible World** – Jessica Slice (2025). On disabled parenting, its joys and the stigma and discrimination around it, combining the author's experience with interviews and research. *Own voices.*
+
 ### Chronic Illness
 
 - **Mean Baby** – Selma Blair (2022). Unflinchingly honest memoir about life with multiple sclerosis, addiction, and self-discovery. Blair calls her MS diagnosis a "surprising salvation" and "engag[es] with her MS starkly and movingly." *Own voices.*
@@ -298,6 +322,22 @@ Start here. These are foundational texts for understanding disability rights, cu
 - **Brain on Fire: My Month of Madness** – Susannah Cahalan. Autoimmune encephalitis initially misdiagnosed as psychiatric illness. *Own voices.*
 
 - **The Invisible Kingdom: Reimagining Chronic Illness** – Meghan O'Rourke. *Own voices.*
+
+- **The Cancer Journals** – Audre Lorde (1980). Lorde's account of breast cancer and mastectomy, in which she questions the pressure on women to hide physical loss behind a prosthesis. *Own voices.*
+
+- **The Wounded Storyteller: Body, Illness, and Ethics** – Arthur W. Frank (1995). Argues that ill people are more than patients: they are storytellers who make sense of suffering by telling it. Draws on published illness narratives and on the stories of people with cancer, chronic fatigue syndrome and disabilities.
+
+- **The Sound of a Wild Snail Eating** – Elisabeth Tova Bailey (2010). The author's account of closely observing a common woodland snail.
+
+- **Pain Woman Takes Your Keys, and Other Essays from a Nervous System** – Sonya Huber (2017). Literary and experimental essays about living with chronic pain. *Own voices.*
+
+- **The Undying: Pain, Vulnerability, Mortality, Medicine, Art, Time, Dreams, Data, Exhaustion, Cancer, and Care** – Anne Boyer (2019). An account of being diagnosed with aggressive triple-negative breast cancer, and of mortality and the gendered politics of illness. *Own voices.*
+
+- **The Lady's Handbook for Her Mysterious Illness: A Memoir** – Sarah Ramey (2020). A memoir of a decade with an illness that doctors could not diagnose or treat and suggested was all in her head. *Own voices.*
+
+- **What Doesn't Kill You: A Life with Chronic Illness; Lessons from a Body in Revolt** – Tessa Miller (2021). A journalist's account of years of procedures and misdiagnoses before a diagnosis of Crohn's disease, combined with reporting on how Americans live with long-term diagnoses. *Own voices.*
+
+- **Unwell Women: Misdiagnosis and Myth in a Man-Made World** – Elinor Cleghorn (2021). A history of how medicine has failed women, from ancient Greece to autoimmune disease, written after the author's own long wait for an autoimmune diagnosis. *Own voices.*
 
 ### Deaf & Hard of Hearing
 
@@ -310,6 +350,14 @@ Start here. These are foundational texts for understanding disability rights, cu
 - **Train Go Sorry: Inside a Deaf World** – Leah Hager Cohen. *Own voices.*
 
 - **Touch the Future: A Manifesto in Essays** – John Lee Clark (2023). Born Deaf into an ASL-signing family and blind by adolescence, Clark writes from the Protactile movement—a touch-based language created by and for DeafBlind people. Argues it is the sighted-hearing world that is impoverished. *Own voices.*
+
+- **Everyone Here Spoke Sign Language: Hereditary Deafness on Martha's Vineyard** – Nora Ellen Groce (1985). A study, not a memoir: why hereditary deafness was so common on Martha's Vineyard, and the place deaf people held in town life there.
+
+- **Deaf in America: Voices from a Culture** – Carol Padden & Tom Humphries (1988). Two Deaf authors make the case for a Deaf culture, united by and expressed through American Sign Language. *Own voices.*
+
+- **Mean Little Deaf Queer: A Memoir** – Terry Galloway (2009). A performer's memoir of going deaf as a child, of her queer identity, and of using theater to defy her circumstances. *Own voices.*
+
+- **Hearing Happiness: Deafness Cures in History** – Jaipreet Virdi (2020). A history of cures, treatments and technologies for deafness in America, woven with the author's own story of becoming deaf at age four after meningitis. *Own voices.*
 
 ### Blind & Low Vision
 
