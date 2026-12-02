@@ -147,6 +147,26 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **The Capitol Crawl and the Americans with Disabilities Act** – Documentación de la acción de 1990.
 
+- **From Good Will to Civil Rights: Transforming Federal Disability Policy** – Richard K. Scotch (1984). Cómo se redactó y se puso en práctica la Sección 504 de la Ley de Rehabilitación de 1973, a partir de entrevistas con responsables de políticas públicas y líderes del movimiento por los derechos de las personas con discapacidad. Una segunda edición lleva la historia hasta la década de 1990 y la ADA.
+
+- **FDR's Splendid Deception** – Hugh Gregory Gallagher (1985). Una biografía de Franklin D. Roosevelt centrada en su parálisis a causa de la polio y en el esfuerzo sostenido por ocultar al público su alcance.
+
+- **Make Them Go Away: Clint Eastwood, Christopher Reeve and the Case against Disability Rights** – Mary Johnson (2003). Comienza con la campaña pública del actor Clint Eastwood contra la Ley de Estadounidenses con Discapacidades (ADA) en 2000, después de que su hotel en California fuera demandado por incumplir las normas de accesibilidad, y pasa a examinar los argumentos que se esgrimen contra los derechos de las personas con discapacidad.
+
+- **Polio: An American Story** – David M. Oshinsky (2005). La epidemia de polio en Estados Unidos en las décadas de 1940 y 1950 y la carrera por desarrollar una vacuna, de la que salieron dos: una de un equipo dirigido por Jonas Salk y otra de un equipo dirigido por Albert Sabin.
+
+- **Enabling Acts: The Hidden Story of How the Americans with Disabilities Act Gave the Largest US Minority Its Rights** – Lennard J. Davis (2015). La historia tras bambalinas de cómo se aprobó la ADA, mediante una alianza entre activistas de Berkeley y republicanos conservadores, con una evaluación de dónde la ley ha tenido éxito y dónde se ha quedado corta. Publicado por el 25.º aniversario de la ADA.
+
+- **Telethons: Spectacle, Disability, and the Business of Charity** – Paul K. Longmore (2016). Una historia cultural del teletón benéfico: su auge y las personas filántropas, políticas, celebridades, empresas patrocinadoras y beneficiarias que participaron.
+
+- **Defectives in the Land: Disability and Immigration in the Age of Eugenics** – Douglas C. Baynton (2016). Sostiene que las restricciones a la inmigración en Estados Unidos a fines del siglo XIX y principios del XX buscaban ante todo impedir la entrada de personas con discapacidad al país. El título usa el lenguaje de las leyes que estudia.
+
+- **No Right to Be Idle: The Invention of Disability, 1840s-1930s** – Sarah F. Rose (2017). Une la historia de la discapacidad y la historia del trabajo para mostrar cómo las personas con discapacidad fueron expulsadas del trabajo en fábricas, granjas y hogares y empujadas a instituciones, asilos para pobres y pobreza.
+
+- **Accessible America: A History of Disability and Design** – Bess Williamson (2019). Una historia del diseño accesible en Estados Unidos, desde los años posteriores a la Segunda Guerra Mundial hasta la Ley de Barreras Arquitectónicas de 1968 y la ADA, y de la resistencia que encontró entre políticos y diseñadores.
+
+- **Disability Pride: Dispatches from a Post-ADA World** – Ben Mattlin (2022). El retrato que hace un periodista con discapacidad, a partir de entrevistas y reportajes, de la comunidad de personas con discapacidad desde la ADA: la generación que creció después de ella, el movimiento de la neurodiversidad, la cultura de la discapacidad y las carencias del movimiento, entre ellas la invisibilización de las personas no blancas y LGBTQIA+. *Voz propia.*
+
 #### Institucionalización y eugenesia
 
 - **The State Boys Rebellion** – Michael D'Antonio. Investigación sobre la Fernald State School.
@@ -175,6 +195,12 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **Decarcerating Disability: Deinstitutionalization and Prison Abolition** – Liat Ben-Moshe (2020). Conecta el cierre de instituciones para personas con discapacidad y de hospitales psiquiátricos, la mayor salida de centros de encierro del siglo XX, con los debates actuales sobre la abolición de las prisiones.
 
+- **Killing the Black Body: Race, Reproduction, and the Meaning of Liberty** – Dorothy Roberts (1997). Una historia del control de la reproducción de las mujeres negras en Estados Unidos, desde la esclavitud hasta programas gubernamentales que, todavía en la década de 1970, presionaron a miles de mujeres negras pobres para que fueran esterilizadas. *Aviso de contenido: esterilización bajo coacción, esclavitud.*
+
+- **Medical Apartheid: The Dark History of Medical Experimentation on Black Americans from Colonial Times to the Present** – Harriet A. Washington (2006). Una historia de la experimentación médica con personas negras en Estados Unidos desde la época de la esclavitud hasta el presente, incluidos experimentos realizados sin el conocimiento de las personas y el uso de la eugenesia para justificarlos. *Aviso de contenido: experimentación médica sin consentimiento.*
+
+- **The Protest Psychosis: How Schizophrenia Became a Black Disease** – Jonathan M. Metzl (2010). La historia que escribe un psiquiatra sobre el Ionia State Hospital de Míchigan en la década de 1960, uno de los hospitales psiquiátricos estatales más grandes del país antes de la desinstitucionalización, y sobre cómo la esquizofrenia llegó a tratarse como una enfermedad de personas negras.
+
 #### Historia global
 
 - **Disability in the Global South** – Shaun Grech y Karen Soldatic (eds.). Perspectivas críticas sobre la discapacidad en los contextos de la mayoría del mundo. *Sur Global.*
@@ -201,6 +227,22 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **The Future Is Disabled: Prophecies, Love Notes, and Mourning Songs** – Leah Lakshmi Piepzna-Samarasinha (2022). Un compañero, en clave crip-futurista y de la era de la pandemia, de *Care Work*: pregunta qué significa que la mayoría futura pueda tener discapacidad, y por qué eso no es una tragedia. *Voz propia.* *NC: muerte, duelo, suicidio.*
 
+- **Black Disability Politics** – Sami Schalk (2022). Muestra cómo la discapacidad ha sido central en el activismo negro desde la década de 1970 hasta hoy, a partir de los archivos del Partido Pantera Negra y del National Black Women's Health Project y de entrevistas con trabajadoras y trabajadores culturales negros con discapacidad.
+
+- **The Rejected Body: Feminist Philosophical Reflections on Disability** – Susan Wendell (1996). Vincula la experiencia de la autora con la encefalomielitis miálgica (síndrome de fatiga crónica) con la teoría feminista, y sostiene que el conocimiento de las personas con discapacidad debe formar parte de la ética feminista y de la crítica a la autoridad de la medicina. *Voz propia.*
+
+- **Exile and Pride: Disability, Queerness, and Liberation** – Eli Clare (1999). Ensayos de un escritor con discapacidad y de género queer que entretejen memorias, historia y pensamiento político en torno a los significados del hogar, y que piden movimientos de justicia social accesibles para todas las personas. *Voz propia.*
+
+- **What Can a Body Do? How We Meet the Built World** – Sara Hendren (2020). Una mirada a las cosas que usamos y los espacios que habitamos, y una invitación a imaginar un mundo mejor diseñado.
+
+- **Crip Kinship: The Disability Justice and Art Activism of Sins Invalid** – Shayda Kafai (2021). La historia de Sins Invalid, un proyecto de artes escénicas del Área de la Bahía de San Francisco centrado en la justicia queer para las personas con discapacidad, y de lo que su activismo artístico enseña sobre la supervivencia colectiva. Prólogo de Patty Berne. Complementa a *Skin, Tooth, and Bone*, más arriba.
+
+- **Health Communism** – Beatrice Adler-Bolton y Artie Vierkant (2022). Sostiene que el capitalismo usa la salud, la discapacidad, la locura y la enfermedad para marcar a algunas personas como "excedente", una carga que hay que administrar, y llama a una política de izquierda que rompa el vínculo entre el capital y la salud.
+
+- **Against Technoableism: Rethinking Who Needs Improvement** – Ashley Shew (2023). Un manifiesto que sostiene que las personas con discapacidad son las verdaderas expertas en tecnología y discapacidad, escrito por una bioeticista que se describe como una persona amputada, con pérdida auditiva, efectos cognitivos de la quimioterapia, enfermedad de Crohn y tinnitus. *Voz propia.*
+
+- **How to Tell When We Will Die: On Pain, Disability, and Doom** – Johanna Hedva (2024). Ensayos sobre el cuidado, la enfermedad y la muerte que parten del ensayo "Sick Woman Theory", en el que Hedva trata la enfermedad como una experiencia social además de biológica. *Voz propia.*
+
 ---
 
 ### Guías y práctico
@@ -222,6 +264,10 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 - **Crippled: Austerity and the Demonization of Disabled People** – Frances Ryan. Ensayos centrados en el Reino Unido. *Voz propia.*
 
 - **Nothing About Us Without Us: Disability Oppression and Empowerment** – James Charlton. *Sur Global.*
+
+- **The Ragged Edge: The Disability Experience from the Pages of the First Fifteen Years of The Disability Rag** – Barrett Shaw, ed. (1994). Una antología de textos de los primeros quince años de *The Disability Rag*, con piezas de Mary Johnson, Laura Hershey, Billy Golfus y otras personas.
+
+- **Disability Intimacy: Essays on Love, Care, and Desire** – Alice Wong, ed. (2024). La continuación de *Disability Visibility*: textos en primera persona sobre la intimidad en sus muchas formas, entre ellas el cuidado, la comunidad, el acceso, la amistad y el sexo. *Voz propia.*
 
 ---
 

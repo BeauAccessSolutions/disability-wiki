@@ -7,6 +7,13 @@ All notable changes to the Disability Wiki project are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **23 more books added to the book list** (2026-12-01, `media/books.md` + es): 10 under
+  Specific Movements & Events, 3 under Institutionalization & Eugenics, 8 under Disability
+  Justice & Theory, 2 under Anthologies & Essays. Notes are written from publisher and
+  library catalog descriptions, not from reading the books. *Own voices* is applied to 6
+  entries where the retained description itself states it (Mattlin, Wendell, Clare, Shew,
+  Hedva, and the Wong anthology). Three candidates were held for lack of a description:
+  *The Radical Lives of Helen Keller*, *Pride Against Prejudice*, *The War on Disabled People*.
 - **24 books added to the book list** (2026-12-01, `media/books.md` + es): 10 under
   Institutionalization & Eugenics, 6 under Blind & Low Vision, 4 under Psychiatric
   Disability, 3 under Intellectual & Developmental, 1 under Physical Disability. Notes are

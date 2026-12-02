@@ -147,6 +147,26 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **The Capitol Crawl and the Americans with Disabilities Act** – Documentation of the 1990 action.
 
+- **From Good Will to Civil Rights: Transforming Federal Disability Policy** – Richard K. Scotch (1984). How Section 504 of the Rehabilitation Act of 1973 was written and put into effect, drawing on interviews with policymakers and leaders of the disability rights movement. A second edition carries the story through the 1990s and the ADA.
+
+- **FDR's Splendid Deception** – Hugh Gregory Gallagher (1985). A biography of Franklin D. Roosevelt centered on his paralysis from polio and on the sustained effort to keep its extent from the public.
+
+- **Make Them Go Away: Clint Eastwood, Christopher Reeve and the Case against Disability Rights** – Mary Johnson (2003). Opens with actor Clint Eastwood's public campaign against the Americans with Disabilities Act in 2000, after his California hotel was sued over access violations, and goes on to examine the case made against disability rights.
+
+- **Polio: An American Story** – David M. Oshinsky (2005). The polio epidemic in the United States in the 1940s and 1950s and the race to develop a vaccine, which produced two: one from a team led by Jonas Salk and one from a team led by Albert Sabin.
+
+- **Enabling Acts: The Hidden Story of How the Americans with Disabilities Act Gave the Largest US Minority Its Rights** – Lennard J. Davis (2015). The behind-the-scenes story of how the ADA was passed, through an alliance of Berkeley activists and conservative Republicans, with an assessment of where the law has succeeded and where it has fallen short. Published for the ADA's 25th anniversary.
+
+- **Telethons: Spectacle, Disability, and the Business of Charity** – Paul K. Longmore (2016). A cultural history of the charity telethon: its rise, and the philanthropists, politicians, celebrities, corporate sponsors and recipients involved.
+
+- **Defectives in the Land: Disability and Immigration in the Age of Eugenics** – Douglas C. Baynton (2016). Argues that U.S. immigration restriction in the late nineteenth and early twentieth centuries was meant above all to keep disabled people out of the country. The title uses the language of the laws it studies.
+
+- **No Right to Be Idle: The Invention of Disability, 1840s-1930s** – Sarah F. Rose (2017). Joins disability history and labor history to show how disabled people were pushed out of factory, farm and household work and into institutions, poorhouses and poverty.
+
+- **Accessible America: A History of Disability and Design** – Bess Williamson (2019). A history of accessible design in the United States, from the years after World War II through the Architectural Barriers Act of 1968 and the ADA, and of the resistance it met from politicians and designers.
+
+- **Disability Pride: Dispatches from a Post-ADA World** – Ben Mattlin (2022). A disabled journalist's portrait, built from interviews and reporting, of the disability community since the ADA: the generation that grew up after it, the neurodiversity movement, disability culture, and the movement's shortcomings, including the erasure of nonwhite and LGBTQIA+ people. *Own voices.*
+
 #### Institutionalization & Eugenics
 
 - **The State Boys Rebellion** – Michael D'Antonio. Investigation of the Fernald State School.
@@ -175,6 +195,12 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **Decarcerating Disability: Deinstitutionalization and Prison Abolition** – Liat Ben-Moshe (2020). Connects the closure of disability institutions and psychiatric hospitals, the largest exit from locked facilities in the twentieth century, to today's debates over prison abolition.
 
+- **Killing the Black Body: Race, Reproduction, and the Meaning of Liberty** – Dorothy Roberts (1997). A history of the control of Black women's reproduction in the United States, from slavery to government programs that coerced thousands of poor Black women into sterilization as late as the 1970s. *CN: coerced sterilization, slavery.*
+
+- **Medical Apartheid: The Dark History of Medical Experimentation on Black Americans from Colonial Times to the Present** – Harriet A. Washington (2006). A history of medical experimentation on Black Americans from the era of slavery to the present, including experiments carried out without people's knowledge and the use of eugenics to justify them. *CN: medical experimentation without consent.*
+
+- **The Protest Psychosis: How Schizophrenia Became a Black Disease** – Jonathan M. Metzl (2010). A psychiatrist's history of Ionia State Hospital in Michigan in the 1960s, one of the country's largest state psychiatric hospitals before deinstitutionalization, and of how schizophrenia came to be treated as a Black disease.
+
 #### Global History
 
 - **Disability in the Global South** – Shaun Grech & Karen Soldatic (eds.). Critical perspectives on disability in majority world contexts. *Global South.*
@@ -201,6 +227,22 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **The Future Is Disabled: Prophecies, Love Notes, and Mourning Songs** – Leah Lakshmi Piepzna-Samarasinha (2022). A pandemic-era, crip-futurist companion to *Care Work*, asking what it means that the future majority may be disabled—and why that isn't a tragedy. *Own voices.* *CN: death, grief, suicide.*
 
+- **Black Disability Politics** – Sami Schalk (2022). Shows how disability has been central to Black activism from the 1970s to the present, drawing on the archives of the Black Panther Party and the National Black Women's Health Project and on interviews with Black disabled cultural workers.
+
+- **The Rejected Body: Feminist Philosophical Reflections on Disability** – Susan Wendell (1996). Connects the author's experience of myalgic encephalomyelitis (chronic fatigue syndrome) to feminist theory, and argues that the knowledge of disabled people belongs in feminist ethics and in criticism of medicine's authority. *Own voices.*
+
+- **Exile and Pride: Disability, Queerness, and Liberation** – Eli Clare (1999). Essays by a disabled, genderqueer writer that weave memoir, history and political thinking around the meanings of home, and call for social justice movements that are accessible to everyone. *Own voices.*
+
+- **What Can a Body Do? How We Meet the Built World** – Sara Hendren (2020). A look at the things we use and the spaces we inhabit, and an invitation to imagine a better-designed world.
+
+- **Crip Kinship: The Disability Justice and Art Activism of Sins Invalid** – Shayda Kafai (2021). The story of Sins Invalid, a San Francisco Bay Area performance project centered on queer disability justice, and of what its art activism teaches about collective survival. Foreword by Patty Berne. Pairs with *Skin, Tooth, and Bone* above.
+
+- **Health Communism** – Beatrice Adler-Bolton & Artie Vierkant (2022). Argues that capitalism uses health, disability, madness and illness to mark some people as "surplus," a burden to be managed, and calls for a left politics that breaks the tie between capital and health.
+
+- **Against Technoableism: Rethinking Who Needs Improvement** – Ashley Shew (2023). A manifesto arguing that disabled people are the real experts on technology and disability, by a bioethicist who describes herself as a "hard-of-hearing chemobrained amputee with Crohn's disease and tinnitus." *Own voices.*
+
+- **How to Tell When We Will Die: On Pain, Disability, and Doom** – Johanna Hedva (2024). Essays on care, illness and death that build on the author's essay "Sick Woman Theory," which treats illness as a social experience as well as a biological one. *Own voices.*
+
 ---
 
 ### Guides & Practical
@@ -222,6 +264,10 @@ Start here. These are foundational texts for understanding disability rights, cu
 - **Crippled: Austerity and the Demonization of Disabled People** – Frances Ryan. UK-focused essays. *Own voices.*
 
 - **Nothing About Us Without Us: Disability Oppression and Empowerment** – James Charlton. *Global South.*
+
+- **The Ragged Edge: The Disability Experience from the Pages of the First Fifteen Years of The Disability Rag** – Barrett Shaw, ed. (1994). An anthology of writing from the first fifteen years of *The Disability Rag*, with pieces by Mary Johnson, Laura Hershey, Billy Golfus and others.
+
+- **Disability Intimacy: Essays on Love, Care, and Desire** – Alice Wong, ed. (2024). The follow-up to *Disability Visibility*: first-person writing on intimacy in its many forms, including caregiving, community, access, friendship and sex. *Own voices.*
 
 ---
 
