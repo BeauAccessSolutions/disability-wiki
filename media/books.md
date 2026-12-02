@@ -209,6 +209,8 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **Disability Studies in India: Global Discourses, Local Realities** – Renu Addlakha, ed. (2013). A collection of recent work in disability studies from across India, with essays that approach disability from several disciplines and social settings. *Global South.*
 
+- **Deaf in Japan: Signing and the Politics of Identity** – Karen Nakamura (2006). A history of the deaf community in Japan, from the first schools for the deaf in the 1870s through postwar deaf activism to current disputes over signing and assimilation, based on archives and on interviews with three generations of deaf people. *Global South.*
+
 ---
 
 ### Disability Justice & Theory
@@ -249,6 +251,8 @@ Start here. These are foundational texts for understanding disability rights, cu
 
 - **Loving Our Own Bones: Disability Wisdom and the Spiritual Subversiveness of Knowing Ourselves Whole** – Julia Watts Belser (2023). A rabbi, scholar and wheelchair user rereads disability in the Bible, from Moses's stutter to Jacob's limp, against tellings that treat it as a metaphor or something to overcome. *Own voices.*
 
+- **Empire of Normality: Neurodiversity and Capitalism** – Robert Chapman (2023). Argues that the idea of a "normal" brain is a product of capitalism, and traces the histories of the neurodiversity and disability movements to make the case that neurodivergent liberation means challenging it.
+
 ---
 
 ### Guides & Practical
@@ -288,6 +292,8 @@ Start here. These are foundational texts for understanding disability rights, cu
 - **All the Weight of Our Dreams: On Living Racialized Autism** – Lydia X. Z. Brown, E. Ashkenazy & Morénike Giwa Onaiwu, eds. (2017). An anthology of writing by more than a hundred autistic people of color. *Own voices.*
 
 - **Growing Up Disabled in Australia** – Carly Findlay, ed. (2021). More than forty writers with a disability or chronic illness tell their own stories of growing up in Australia. *Own voices.*
+
+- **We've Got This: Stories by Disabled Parents** – Eliza Hull, ed. (2022). An Australian anthology of stories by parents with disabilities, including blind parents, Deaf parents and a mother with dwarfism. *Own voices.*
 
 ---
 
@@ -334,6 +340,10 @@ Start here. These are foundational texts for understanding disability rights, cu
 - **Sipping Dom Pérignon Through a Straw: Reimagining Success as a Disabled Achiever** – Eddie Ndopu (2023). A memoir by a humanitarian born with spinal muscular atrophy, centered on his time at Oxford University on a full scholarship and the exclusion he met there. *Own voices.*
 
 - **Unfit Parent: A Disabled Mother Challenges an Inaccessible World** – Jessica Slice (2025). On disabled parenting, its joys and the stigma and discrimination around it, combining the author's experience with interviews and research. *Own voices.*
+
+- **Elegy for a Disease: A Personal and Cultural History of Polio** – Anne Finger (2006). A memoir that interweaves the author's own polio, contracted as a very young child a few months before the Salk vaccine became widely available, with a social and cultural history of the disease. *Own voices.*
+
+- **Easy Beauty: A Memoir** – Chloé Cooper Jones (2022). A philosophy professor born with sacral agenesis writes about disability, motherhood, and the myths behind our standards of beauty and desirability. *Own voices.*
 
 ### Chronic Illness
 
@@ -422,6 +432,8 @@ Start here. These are foundational texts for understanding disability rights, cu
 - **Neuroqueer Heresies: Notes on the Neurodiversity Paradigm, Autistic Empowerment, and Postnormal Possibilities** – Nick Walker (2021). Walker's collected shorter writings on neurodiversity, autism and neuroqueer theory.
 
 - **Unmasking Autism: Discovering the New Faces of Neurodiversity** – Devon Price (2022). On masked autism, in which autistic people hide their traits to fit in at a cost to their mental health. Blends the author's own experience of masking with history, research and personal profiles. *Own voices.*
+
+- **We're Not Broken: Changing the Autism Conversation** – Eric Garcia (2021). An autistic journalist reports on what it is like to be autistic across America and on the gaps in education, health care and policy, including the experiences of autistic people of color, LGBTQ autistic people and people with higher support needs. *Own voices.*
 
 ### Psychiatric Disability
 

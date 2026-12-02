@@ -209,6 +209,8 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **Disability Studies in India: Global Discourses, Local Realities** – Renu Addlakha, ed. (2013). Una colección de trabajos recientes en estudios de la discapacidad de toda la India, con ensayos que abordan la discapacidad desde varias disciplinas y contextos sociales. *Sur Global.*
 
+- **Deaf in Japan: Signing and the Politics of Identity** – Karen Nakamura (2006). Una historia de la comunidad sorda en Japón, desde las primeras escuelas para personas sordas en la década de 1870, pasando por el activismo sordo de la posguerra, hasta las disputas actuales sobre la lengua de señas y la asimilación, basada en archivos y en entrevistas con tres generaciones de personas sordas. *Sur Global.*
+
 ---
 
 ### Justicia para las personas con discapacidad y teoría
@@ -249,6 +251,8 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 
 - **Loving Our Own Bones: Disability Wisdom and the Spiritual Subversiveness of Knowing Ourselves Whole** – Julia Watts Belser (2023). Una rabina, académica y usuaria de silla de ruedas relee la discapacidad en la Biblia, del tartamudeo de Moisés a la cojera de Jacob, frente a las versiones que la tratan como metáfora o como algo que superar. *Voz propia.*
 
+- **Empire of Normality: Neurodiversity and Capitalism** – Robert Chapman (2023). Sostiene que la idea de un cerebro "normal" es producto del capitalismo, y recorre las historias de los movimientos de la neurodiversidad y de la discapacidad para argumentar que la liberación neurodivergente exige cuestionarlo.
+
 ---
 
 ### Guías y práctico
@@ -288,6 +292,8 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 - **All the Weight of Our Dreams: On Living Racialized Autism** – Lydia X. Z. Brown, E. Ashkenazy y Morénike Giwa Onaiwu, eds. (2017). Una antología de textos de más de cien personas autistas de color. *Voz propia.*
 
 - **Growing Up Disabled in Australia** – Carly Findlay, ed. (2021). Más de cuarenta escritoras y escritores con una discapacidad o enfermedad crónica cuentan sus propias historias de crecer en Australia. *Voz propia.*
+
+- **We've Got This: Stories by Disabled Parents** – Eliza Hull, ed. (2022). Una antología australiana de historias de madres y padres con discapacidad, entre ellos personas ciegas, personas Sordas y una madre con enanismo. *Voz propia.*
 
 ---
 
@@ -334,6 +340,10 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 - **Sipping Dom Pérignon Through a Straw: Reimagining Success as a Disabled Achiever** – Eddie Ndopu (2023). Las memorias de un activista humanitario nacido con atrofia muscular espinal, centradas en su paso por la Universidad de Oxford con una beca completa y en la exclusión que encontró allí. *Voz propia.*
 
 - **Unfit Parent: A Disabled Mother Challenges an Inaccessible World** – Jessica Slice (2025). Sobre la crianza por parte de madres y padres con discapacidad, sus alegrías y el estigma y la discriminación que la rodean; combina la experiencia de la autora con entrevistas e investigación. *Voz propia.*
+
+- **Elegy for a Disease: A Personal and Cultural History of Polio** – Anne Finger (2006). Unas memorias que entretejen la polio de la propia autora, contraída de muy niña pocos meses antes de que la vacuna Salk estuviera ampliamente disponible, con una historia social y cultural de la enfermedad. *Voz propia.*
+
+- **Easy Beauty: A Memoir** – Chloé Cooper Jones (2022). Una profesora de filosofía nacida con agenesia sacra escribe sobre la discapacidad, la maternidad y los mitos que sostienen nuestros estándares de belleza y de lo deseable. *Voz propia.*
 
 ### Enfermedad crónica
 
@@ -422,6 +432,8 @@ Empieza aquí. Estos son textos fundamentales para comprender los derechos, la c
 - **Neuroqueer Heresies: Notes on the Neurodiversity Paradigm, Autistic Empowerment, and Postnormal Possibilities** – Nick Walker (2021). Los escritos breves reunidos de Walker sobre neurodiversidad, autismo y teoría neuroqueer.
 
 - **Unmasking Autism: Discovering the New Faces of Neurodiversity** – Devon Price (2022). Sobre el autismo enmascarado, en el que las personas autistas ocultan sus rasgos para encajar a costa de su salud mental. Combina la experiencia del propio autor con el enmascaramiento con historia, investigación y perfiles personales. *Voz propia.*
+
+- **We're Not Broken: Changing the Autism Conversation** – Eric Garcia (2021). Un periodista autista informa sobre cómo es ser autista en Estados Unidos y sobre las carencias en educación, salud y políticas públicas, incluidas las experiencias de personas autistas de color, personas autistas LGBTQ y personas con mayores necesidades de apoyo. *Voz propia.*
 
 ### Discapacidad psiquiátrica
 
